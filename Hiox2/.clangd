@@ -1,0 +1,9 @@
+# clangd 配置（2026-12-25）：编译数据库显式定位 + 标准 flag 兜底。
+# 为什么必须：clangd 只自动搜索精确名 "build/"，Hiox2 的构建目录叫
+# build_ubuntu_linux/ 不在其规则内——不指定则 fallback 裸解析（零 include
+# 路径，跨文件跳转全失效，clangd 日志报 Failed to find compilation database）。
+# 相对路径基准 = 本文件所在目录（Hiox2/）；本文件按源文件目录向上查找，
+# 与 VSCode 打开哪个 workspace 目录无关（本地/远程一致生效）。
+CompileFlags:
+  CompilationDatabase: build_ubuntu_linux
+  Add: [-std=gnu++17]  # 只对不在 database 里的散文件兜底

@@ -1,0 +1,222 @@
+# HBus - GDBus IPC Library
+
+版本: demo_0227_V2.1
+
+HBus 是一个基于 GDBus 的 IPC 通信库，专为汽车嵌入式系统设计，提供统一的 C++ 适配层。
+1. 包含用例代码example目录，内含完整的使用示例。
+2. 包含通信节点管理上位机，方便添加和删除节点。
+
+
+## 快速开始
+
+### 编译方式
+
+HBus 支持两种编译模式：
+
+#### 1. 配置文件模式（推荐）
+
+```bash
+# 1. 复制示例配置文件
+cp build.conf.example build.conf
+
+# 2. 编辑配置文件，设置目标平台和 SDK 路径
+vim build.conf
+
+# 3. 运行编译（无需参数）
+./build.sh
+```
+
+#### 2. 命令行模式
+
+```bash
+# 本地 Ubuntu 构建
+./build.sh ubuntu
+
+# Ubuntu 构建 + 测试模式
+./build.sh ubuntu test
+
+# A53 交叉编译
+./build.sh a53
+
+# NAD 交叉编译
+./build.sh nad
+
+# BCM 交叉编译
+./build.sh bcm
+
+# Remote 后台集成交叉编译（与 a53 共享 SDK）
+./build.sh remote
+
+# i.MX9 交叉编译
+./build.sh imx9
+
+# 安装到远程服务器
+./build.sh server
+```
+
+### 编译选项
+
+| 命令 | 说明 |
+|------|------|
+| `./build.sh` | 配置文件模式，从 build.conf 读取配置 |
+| `./build.sh ubuntu` | 本地 Ubuntu 构建 (x86_64) |
+| `./build.sh ubuntu test` | 本地构建 + 启用 GDBUS_TEST 宏 |
+| `./build.sh a53` | NXP S32G A53 核心交叉编译 (ARMv8-A) |
+| `./build.sh nad` | NAD 平台交叉编译 (ARMv7-A) |
+| `./build.sh bcm` | Broadcom 平台交叉编译 (AArch64) |
+| `./build.sh remote` | 后台集成交叉编译（与 a53 共享 E541 SDK） |
+| `./build.sh imx9` | i.MX9 交叉编译 (ARMv8-A + crypto) |
+| `./build.sh server` | 安装到系统路径 (/usr/lib, /usr/include) |
+
+### 交叉编译架构
+
+交叉编译使用**统一 toolchain 文件** `cmake/toolchains/cross.cmake`，替代了旧的独立平台 toolchain。
+
+#### 数据驱动设计
+
+```
+cmake/platforms.cmake        ← 平台配置注册表（唯一数据源）
+       ↓                     ← include
+cmake/toolchains/cross.cmake  ← 统一交叉编译 toolchain
+       ↓                     ← 自动加载 (CMAKE_TOOLCHAIN_FILE 机制)
+cmake/Platform.cmake          ← 平台逻辑层（build.sh source 的 SDK 脚本优先）
+```
+
+- **`platforms.cmake`**: 数据层，定义每个平台的 sysroot、编译器前缀、extra flags、D-Bus socket 路径
+- **`cross.cmake`**: 统一 toolchain，在 `project()` 之前执行，根据 `CROSS_COMPILE_MODE` 加载平台配置
+- **`Platform.cmake`**: 逻辑层，在 `project()` 之后执行，设置头文件路径等
+
+#### 新增平台只需改 1 个核心文件
+
+参见 `CLAUDE.md` 中的"新增目标平台"章节。以 `imx9` 为例：
+
+1. **`cmake/platforms.cmake`** — 加 1 个 `elseif` 分支（~10 行）
+2. **`build.sh`** — 追加 4 处平台名（~4 行）
+3. **`build.conf.example`** — 更新注释和示例（~3 行）
+
+不需要新建 toolchain 文件。
+
+#### source 环境脚本自动检测
+
+`build.sh` 会自动查找 SDK 根目录下的 `environment-setup-*` 脚本并 source，因此不同平台的 SDK 只要放在 `SDK_PATH` 对应的目录下即可自动适配编译器和 sysroot。
+
+### 配置文件说明
+
+`build.conf` 文件包含以下配置项：
+
+```bash
+# 目标平台 (nad/a53/bcm/ubuntu/server/remote/imx9)
+export BUILD_TARGET="ubuntu"
+
+# SDK 根目录路径（交叉编译需要，ubuntu/server 忽略）
+export SDK_PATH="/home/yx/SDK/E541"
+
+# 工具链环境脚本（已弃用，统一 cross.cmake 不再需要）
+# export TOOLCHAIN_SCRIPT="environment-setup-cortexa53-crypto-fsl-linux"
+```
+
+**各平台默认 SDK 路径：**
+
+| 平台 | 默认 SDK 路径 | CROSS_COMPILE_MODE |
+|------|--------------|-------------------|
+| ubuntu | (系统编译器) | 0 |
+| a53 | /home/yx/SDK/E541 | 1 |
+| remote | /home/yx/SDK/E541 (与 a53 共享) | 1 |
+| nad | /home/yx/SDK/ag35New | 2 |
+| bcm | /opt/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-linux-gnu | 3 |
+| imx9 | /home/yx/SDK/imx9 | 4 |
+
+## 编译输出
+
+- **库文件**: `libhbus-1.so`
+- **头文件**: `dbusinterface.h`
+- **输出目录**: `build_<platform>/release/`
+
+## 依赖
+
+- GLib 2.0+
+- GIO 2.0+
+- gobject-2.0
+- pthread
+- OpenSSL
+
+## 目录结构
+
+```
+HBus/
+├── build.sh                  # 编译脚本
+├── build.conf                # 配置文件（需从 example 复制）
+├── build.conf.example        # 配置文件示例
+├── CMakeLists.txt            # CMake 配置
+├── cmake/
+│   ├── Platform.cmake        # 平台逻辑层
+│   ├── platforms.cmake       # 平台注册表（所有平台的唯一数据源）
+│   └── toolchains/
+│       └── cross.cmake       # 统一交叉编译 toolchain
+├── GDBus/
+│   ├── dbusinterface.h       # 公共 API 头文件（socket 路径由 CMake 宏传入）
+│   ├── dbusinterface.cpp     # 公共 API 实现
+│   └── Generate_gcode/
+│       ├── gdbusPlantform.h    # 平台抽象层（22 个节点类）
+│       ├── autogen.sh          # 代码生成脚本
+│       └── org.gtk.HSAEGDBus.*.xml  # D-Bus 接口定义
+├── TestDemo/                 # 测试程序, 使用库可以参考实现
+│   ├── Sever_demo/
+│   └── Client_demo/
+├── Utility/                  # 工具库
+├── HBus_autoGen_tool/        # GUI 管理工具
+└── tests/                    # 测试脚本
+```
+
+## 使用示例
+
+```cpp
+#include "dbusinterface.h"
+
+// 服务端
+GDBusInterface_adapter server(HSAE_GDBUS_NODE_IPC);
+server.register_method_cb([](std::string data) -> std::string {
+    return "Response: " + data;
+});
+server.server_init();
+server.server_loop();  // 通常在独立线程中运行
+
+// 客户端
+GDBusInterface_adapter client(HSAE_GDBUS_NODE_IPC);
+client.client_init();
+bool success;
+std::string result = client.sync_call_ret_method("Request", &success);
+```
+
+## 自动生成工具
+
+HBus 提供了一个 GUI 工具用于管理 D-Bus 服务节点：
+
+```bash
+# 运行打包后的可执行文件
+./hbus_autogen
+
+# 或运行开发版本
+cd HBus_autoGen_tool && python3 src/main.py
+```
+
+功能：
+- 创建/删除服务节点
+- 自动生成 XML 定义和 C++ 代码
+- 编译和测试节点
+
+## 相关文档
+
+- `CLAUDE.md` - Claude Code 项目指南（含完整的新增平台步骤）
+- `readme` - 本文件，快速参考
+- `HBUS_PROJECT_ANALYSIS.md` - 项目详细分析（英文）
+- `HBUS_PROJECT_ANALYSIS_CN.md` - 项目详细分析（中文）
+- `GDBUS_TBOXMETHOD_RET_ISSUES.md` - 内存泄漏修复说明
+
+## 版本历史
+
+| 版本 | 日期 | 说明 |
+|------|------|------|
+| demo_0227_V2.1 | 2024-02 | 当前版本 |
+| v3.03 | - | 内存泄漏修复 |
+| v3.01 | - | 异步调用支持 |

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<node name="/org/gtk/HSAE/Camera">
+<interface name="org.gtk.HSAE.Camera">
+    <method name="TBOXMethod">
+        <arg name="in"  type="(ay)"  direction="in" />
+    </method>
+    <method name="TBOXMethodRet">
+        <arg name="in"  type="(ay)"  direction="in" />
+        <arg name="ret" type="(ay)"  direction="out"/>
+    </method>
+    <signal name="TBOXSig">
+        <arg name="arg" type="(ay)"/>
+    </signal>
+</interface>
+</node>

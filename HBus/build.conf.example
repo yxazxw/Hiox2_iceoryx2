@@ -1,0 +1,78 @@
+# HBus 构建配置文件示例
+# 复制此文件为 build.conf 并根据您的环境修改
+#
+# 使用方式:
+#   1. cp build.conf.example build.conf
+#   2. 编辑 build.conf 设置您的配置
+#   3. 运行 ./build.sh (不带参数将使用配置文件)
+#
+# 或者使用命令行模式:
+#   ./build.sh <nad|a53|bcm|ubuntu|server|remote> [test]
+
+#############################################################
+# 目标平台配置
+#############################################################
+
+# 目标平台 (必填)
+# 可选值: nad, a53, bcm, ubuntu, server, remote
+#
+# - nad:     NAD 平台交叉编译 (ARMv7-A)
+# - a53:     NXP S32G A53 核心交叉编译 (ARMv8-A)
+# - bcm:     Broadcom 平台交叉编译 (AArch64)
+# - imx9:    imx952 平台交叉编译
+# - ubuntu:  本地 Ubuntu 构建 (x86_64)
+# - server:  安装到系统路径 (/usr/lib, /usr/include)
+# - remote:  后台集成交叉编译 (与 a53 共享 SDK/E541 sysroot)
+#
+export BUILD_TARGET="ubuntu"
+
+#############################################################
+# SDK 路径配置 (仅交叉编译需要)
+#############################################################
+
+# SDK 根目录路径 (交叉编译需要，ubuntu/server 忽略)
+# - a53/remote: E541 S32G SDK 根目录
+#               默认: /home/yx/SDK/E541
+# - nad: NAD 交叉编译 SDK 根目录（包含 ql-ag35-*-toolchain）
+#         默认: /home/yx/SDK/ag35New
+# - bcm: BCM 工具链目录
+#         默认: /opt/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-linux-gnu
+# - ubuntu/server: 此变量将被忽略
+#
+export SDK_PATH="/home/yx/SDK/E541"
+
+# 工具链环境脚本 (相对路径，相对于 SDK 根目录)
+# 注意: 新的统一 cross.cmake 不再需要此变量，保留仅为向后兼容
+# 旧用法 - a53: environment-setup-cortexa53-crypto-fsl-linux
+# 旧用法 - nad: ql-ol-extsdk-quectel_ag35-xxt_r01a02_sdk/ql-sysroots
+# 旧用法 - bcm: environment-setup-aarch64-none-linux-gnu
+# 旧用法 - ubuntu/server: 此变量将被忽略
+# 新用法 - 统一使用 cmake/toolchains/cross.cmake，只需 SDK_PATH
+#
+export TOOLCHAIN_SCRIPT="environment-setup-cortexa53-crypto-fsl-linux"
+
+#############################################################
+# 配置示例
+#############################################################
+
+# 示例 1: A53 交叉编译
+# export BUILD_TARGET="a53"
+# export SDK_PATH="/home/yx/SDK/E541"
+
+# 示例 2: NAD 交叉编译
+# export BUILD_TARGET="nad"
+# export SDK_PATH="/home/yx/SDK/ag35New"
+
+# 示例 3: BCM 交叉编译
+# export BUILD_TARGET="bcm"
+# export SDK_PATH="/opt/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-linux-gnu"
+
+# 示例 4: 本地 Ubuntu 构建
+# export BUILD_TARGET="ubuntu"
+
+# 示例 5: 安装到系统路径
+# export BUILD_TARGET="server"
+
+# 示例 6: 后台集成编译
+# export BUILD_TARGET="remote"
+# export SDK_PATH="/home/yx/SDK/E541"

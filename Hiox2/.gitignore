@@ -1,0 +1,27 @@
+# Hiox2 仓库白名单（2026-12-25）：
+# 默认排除一切，显式放行 yxipc 库资产——interCore 壳子残留（src/Utility、
+# inc/、lib/、main.cpp 等公司代码）与构建产物物理上进不了仓库。
+# 要新增公开资产时在这里加一行放行。
+
+/*
+!/.clangd
+!/.gitignore
+!/.vscode/
+!/CLAUDE.md
+!/README.md
+!/build.conf
+!/build.sh
+!/CMakeLists.txt
+!/cmake/
+!/config/
+!/examples/
+!/src/
+!/src/yxipc/
+
+# 放行 src/ 后再排除公司残留（顺序规则：后写的覆盖先写的）
+/src/Utility/
+
+# 放行目录内的运行时噪音
+__pycache__/
+*.o
+*.a

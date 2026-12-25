@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "yxipc (ubuntu)",
+            // 索引唯一真源 = 构建目录的编译命令清单（含全部 include/宏，每源文件一份
+            // 精确参数）。includePath/defines 不再手写——compileCommands 模式下被它取代。
+            // ⚠ 新增源文件/改 CMakeLists 后跑一次 ./build.sh ubuntu incr 即自动更新；
+            //   多平台注意：imx9 那份（build_imx9/）的头路径是 sysroot 的，本地解析不了，
+            //   本地开发始终认 ubuntu 这份
+            "compileCommands": "${workspaceFolder}/build_ubuntu_linux/compile_commands.json",
+            "compilerPath": "/usr/bin/g++",
+            "cStandard": "c17",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "linux-gcc-x64",
+            "fallbackExtensions": []
+        }
+    ],
+    "version": 4
+}

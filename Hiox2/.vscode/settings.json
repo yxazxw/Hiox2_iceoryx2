@@ -1,0 +1,18 @@
+{
+    // 语言服务引擎切换（2026-12-25 卡死根因处置）：
+    // cpptools 的 IntelliSense（EDG 前端）解析 iceoryx2 重模板头（一个 TU 展开整个
+    // 模板库）单核打满 + 本 VM 仅 3 核 → Ctrl+点击触发解析即界面停摆。
+    // 引擎换 clangd（LLVM 前端，模板解析快数个量级），两者共用同一份
+    // build_ubuntu_linux/compile_commands.json。cpptools 本体保留 = 调试/断点仍可用。
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "C_Cpp.errorSquiggles": "enabledIfIncludesResolve",
+    // clangd 后台索引限速：3 核 VM 留余量给业务进程（-j=1 个后台索引线程）
+    "clangd.arguments": [
+        "--background-index",
+        "--background-index-priority=low",
+        "-j=2"
+    ],
+    "clangd.fallbackFlags": ["-std=gnu++17"],
+    // 关闭全部行内提示（clangd 的返回值类型/参数名灰字——yx 不需要）
+    "editor.inlayHints.enabled": "off"
+}

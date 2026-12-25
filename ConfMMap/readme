@@ -1,0 +1,52 @@
+3. 刷写数据:
+3.1 刷写can数据
+    S1: 编译一下confMMap代码,将头文件、动态库安装到相应的SDK路径中,安装方法见下方第6点
+	S2:代码中包含头文件 (#include "ConfMMapClass.h"),头文件里有相关方法、字段名以及全局变量 (ConfMMapClass confMMapClass_g) 
+    S3:使用刷写数据函数: 
+        int flushCan(int can_id, BYTE can_data[], VehicleType engine_type = trubo_type)
+    S4:根据函数介绍、参数以及全局变量confMMapClass_g使用函数,示例如下:
+        confMMap::confMMapClass_g.flushCan(canId, pCanMsg)
+        
+3.2 刷写 vin iccid等数据
+    S1 S2同上
+    S3:写入数据:confMMap::TboxActiveInfo_s m_tboxActiveInfo_s;
+		 char vincode[VIN_CODE_LEN + 1] = "12345678901234567";
+		 memcpy(m_tboxActiveInfo_s.vincode,
+ 			vincode, std::min(strlen(vincode),(size_t)VIN_CODE_LEN));
+		if (confMMap::confMMapClass_g.setConfig(m_tboxActiveInfo_s,(char *)m_tboxActiveInfo_s.vincode, sizeof(m_tboxActiveInfo_s.vincode)) != 0)
+                std::cerr << "failed to write vincode to shared memory." << std::endl;
+
+4.读取数据:
+4.1根据can信号字段读取数据
+    S1 S2同上 
+    S3:结构体CanInfo_s找到自己所需要的数据字段。比如车速- VehicleSpeed
+    S4:通过固定方法去获取,示例如下:
+    unsigned int speed = confMMap::confMMapClass_g.getCanInfo().VehicleSpeed * 0.01 ;
+
+4.2根据canID、起始、终止位读取数据
+    S1 S2同上 
+    S3:通过固定方法去获取,示例如下:
+        confMMap::RETVAL ret = CANID_ERROR; 
+        uint64_t val =0; 
+        ret = confMMapClass_g.getCanValByStartBit(atoi(argv[1]),atoi(argv[2]),atoi(argv[3]),val);
+    S4:判断一下返回值,RETVAL 返回一个枚举值,表示操作状态, 等于RET_OK则获取成功,其余都是错误,详见RETVAL
+
+4.3 获取vin iccid等数据
+    S1 S2同上
+    S3:写入数据:
+    confMMap::TboxActiveInfo_s m_tboxActiveInfo_s;
+    confMMap::confMMapClass_g.getConfig(m_tboxActiveInfo_s, (char*)m_tboxActiveInfo_s.vincode,   VIN_CODE_LEN);
+    std::cout << "m_tboxActiveInfo_s.vincode:" << m_tboxActiveInfo_s.vincode  <<std::endl;
+
+5.测试方法:
+    目前代码仓里有一个 testConfMMap.cpp 函数,可以实现测试写数据、测试读数据、测试根据 canid、startBit、endBit 输出字段值;
+
+6.编译方法
+       代码仓里有一个 bian.sh 运行 
+        ./bian.sh 则是生成本地ubuntu可以使用的库
+        ./bian n 则是生成nad核相关的库
+        ./bian a 则是生成A核相关的库。
+        运行前需要将以下四个路径修改成本地SDK的路径
+        脚本编译完成后继续输入"y" 可以将相关头文件、库文件安装到对应SDK里
+        A核 以及 Nad核使用confmmap相关内容的demo 在svn文件同级目录下,编译时可供参考
+        https://192.168.64.45/svn/0_5_智能网联产品线/一汽奔腾_E541/开发库/03.软件/03.SWE.3 软件详细设计与单元构建/confmmap调用端使用方法

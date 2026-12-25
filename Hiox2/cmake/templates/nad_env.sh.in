@@ -1,0 +1,6 @@
+#!/bin/bash
+# NAD 编译环境变量设置脚本
+# 使用方法: source nad_env.sh && make
+
+export STAGING_DIR="@STAGING_DIR@"
+echo "STAGING_DIR 已设置: $STAGING_DIR"

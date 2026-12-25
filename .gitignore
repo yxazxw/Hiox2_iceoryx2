@@ -1,0 +1,29 @@
+# iceoryx2 工作区仓库（2026-12-25，yx 拍板范围）：
+# 只入库自己的资产（Hiox2/HBus/ConfMMap/yx_notes 等）；
+# iceoryx2 第三方源码树（Apache/MIT，可随时从官方 release 重取）整树排除；
+# 构建产物一律不入库。
+
+# ===== iceoryx2 第三方源码树（整树排除）=====
+/iceoryx2-0.10.0/
+/iceoryx2-0.11.0/
+
+# ===== 构建产物（可再生）=====
+# ⚠ 尾斜杠规则只匹配目录、不匹配同名文件（hbus_autogen 是 43M 可执行文件的教训）；
+#   构建目录名用 **/ 通配任何层级（TestDemo/Client_demo/build_ubuntu_linux 的教训）
+**/build_ubuntu_linux/
+**/build_imx9/
+**/build_arm/
+Hiox2/build_*/
+HBus/HBus_autoGen_tool/
+HBus/hbus_autogen
+ConfMMap/build/
+ConfMMap/ubuntu_build/
+/build/
+
+# ===== 会话/本地数据 =====
+HBus/.claude/
+/temp/git-backups/
+*.log
+
+# ===== 嵌套仓库备份目录（.git 历史暂存，确认弃用后可删）=====
+**/.git.bak/

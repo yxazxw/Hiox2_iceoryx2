@@ -1,0 +1,175 @@
+#ifndef ICEORYX_2_TOOLS_GG_H
+#define ICEORYX_2_TOOLS_GG_H
+
+// #include "iox2/pubsub_event.hpp"
+// #include "iox2/bb/into.hpp"
+#include "iceoryx2ToolsInner.h"
+#include <optional>
+
+namespace Iceoryx2Tools
+{
+
+    // struct BlackboardKey
+    // {
+    //     // IOX2_TYPE_NAME is equivalent to the key type name used on the Rust side
+    //     static constexpr const char *IOX2_TYPE_NAME = "BlackboardKey";
+    //     std::uint32_t x; // NOLINT
+    //     std::int64_t y;  // NOLINT
+    //     std::uint16_t z; // NOLINT
+
+    //     // To store and retrieve a key in the blackboard, the key type must implement
+    //     // operator==.
+    //     auto operator==(const BlackboardKey &rhs) const -> bool
+    //     {
+    //         return x == rhs.x && y == rhs.y && z == rhs.z;
+    //     }
+    // };
+
+    // struct TransmissionData
+    // {
+    //     std::int32_t x;
+    //     std::int32_t y;
+    //     double funky;
+    // };
+
+    // struct TransmissionDataRR // request-response
+    // {
+    //     // IOX2_TYPE_NAME is equivalent to the payload type name used on the Rust side
+    //     // static constexpr const char *IOX2_TYPE_NAME = "TransmissionDataRR";
+    //     std::int32_t x;
+    //     std::int32_t y;
+    //     double funky;
+    // };
+
+    // inline auto operator<<(std::ostream &stream, const TransmissionData &value) -> std::ostream &
+    // {
+    //     stream << "TransmissionData { x: " << value.x << ", y: " << value.y << ", funky: " << value.funky << " }";
+    //     return stream;
+    // }
+
+    // inline auto operator<<(std::ostream &stream, const TransmissionDataRR &value) -> std::ostream &
+    // {
+    //     stream << "TransmissionDataRR { x: " << value.x << ", y: " << value.y << ", funky: " << value.funky << " }";
+    //     return stream;
+    // }
+
+    // /// @brief 用于event-communication
+    // constexpr uint64_t HISTORY_SIZE = 20;
+    constexpr iox2::bb::Duration CYCLE_TIME = iox2::bb::Duration::from_secs(1);
+    constexpr iox2::bb::Duration DEADLINE = iox2::bb::Duration::from_secs(2);
+    using namespace iox2; // 引入 iox2 命名空间，简化后续代码中 iceoryx2 类型的书写
+
+    /// @brief Iceoryx2工具类-单例
+    class IceoryxTool
+    {
+
+    public:
+        IceoryxTool(const IceoryxTool &) = delete;
+        IceoryxTool &operator=(const IceoryxTool &) = delete;
+
+        static IceoryxTool &getInstance()
+        {
+            static IceoryxTool instance;
+            return instance;
+        }
+
+        enum class LogLevel : uint8_t
+        {
+            DEBUG = 0,
+            INFO = 1,
+            WARN = 2,
+            ERROR = 3,
+        };
+
+        /// @brief 创建事件notifier+事件listener+publisher
+        /// @tparam T1 打印日志回调函数，void(const char *) or  void(const std::string &)
+        /// @tparam T2 消息事件回调函数。void(PubSubEvent)
+        /// @param logLevel 日志等级
+        /// @param exitFlag 程序退出标志。false运行，true退出监听消息
+        /// @param callbackLog 打印日志回调函数对象
+        /// @param callbackHandleEvent 消息事件回调函数对象
+        template <typename T1,typename T2>
+        void createEventPublisher(IceoryxTool::LogLevel logLevel, const std::atomic_bool &exitFlag, T1 callbackLog,T2 callbackHandleEvent)
+        {
+            if(m_event_pulisher){
+                callbackLog("m_event_pulisher has been created");
+                return;
+            }
+
+            switch (logLevel)
+            {
+            case IceoryxTool::LogLevel::DEBUG:
+                set_log_level_from_env_or(iox2::LogLevel::Debug);
+                break;
+            case IceoryxTool::LogLevel::INFO:
+                set_log_level_from_env_or(iox2::LogLevel::Info);
+                break;
+            case IceoryxTool::LogLevel::WARN:
+                set_log_level_from_env_or(iox2::LogLevel::Warn);
+                break;
+            case IceoryxTool::LogLevel::ERROR:
+                set_log_level_from_env_or(iox2::LogLevel::Error);
+                break;
+            default:
+                set_log_level_from_env_or(iox2::LogLevel::Error);
+                break;
+            }
+            
+            auto node = NodeBuilder().signal_handling_mode(SignalHandlingMode::Disabled).create<ServiceType::Ipc>().value();
+
+            m_event_pulisher.emplace(EventPublisher::create(node, ServiceName::create("iceoryx2/EventPubSub/ServiceNameA").value()));
+            // auto event_pulisher = EventPublisher::create(node, ServiceName::create("iceoryx2/EventPubSub/ServiceNameA").value());
+            auto waitset = WaitSetBuilder().signal_handling_mode(SignalHandlingMode::Disabled).create<ServiceType::Ipc>().value();
+
+            auto publisher_guard = waitset.attach_notification(*m_event_pulisher).value();
+            auto cyclic_trigger_guard = waitset.attach_interval(CYCLE_TIME).value();
+
+            auto on_event = [&](WaitSetAttachmentId<ServiceType::Ipc> attachment_id) -> CallbackProgression
+            {
+                if (attachment_id.has_event_from(cyclic_trigger_guard))
+                {
+                    callbackLog("cyclic_trigger_guard");
+                    if (exitFlag.load())
+                    {
+                        callbackLog("exit flag");
+                        return CallbackProgression::Stop; // 返回 Stop 以终止 waitset 的事件循环
+                    }
+                }
+                else if (attachment_id.has_event_from(publisher_guard))
+                {
+                    m_event_pulisher->handle_event(callbackLog,callbackHandleEvent);
+                }
+                return CallbackProgression::Continue;
+            };
+
+            callbackLog("exit flag=true 1");
+
+            waitset.wait_and_process(on_event).value();//这里会阻塞，直到return CallbackProgression::Stop
+
+            callbackLog("exit flag=true 2");
+        }
+
+        
+        // /// @brief 创建事件notifier+事件listener+subscriber
+        // void createEventSubscriber();
+
+        // /// @brief 创建请求
+        // void createRequest();
+        // // /// @brief 创建响应
+        // void createResponse();
+
+        // /// @brief 创建黑板-阅读者
+        // void createBlackboardOpener();
+
+        // /// @brief 创建黑板-书写者
+        // void createBlackboardCreator();
+
+    private:
+        IceoryxTool() = default;
+        ~IceoryxTool() = default;
+
+        std::optional<EventPublisher> m_event_pulisher;
+    };
+
+} // namespace Iceoryx2ToolLib
+#endif // ICEORYX_2_TOOLS_GG_H

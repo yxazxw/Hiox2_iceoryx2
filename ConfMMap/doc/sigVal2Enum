@@ -1,0 +1,1324 @@
+SigName: SysSt_ACU
+Enum Val:  3 "Self-check mode" 2 "Factory mode" 1 "Error" 0 "No error" ;
+SigName: SeatbeltWarningCmd_Passenger
+Enum Val:  3 "Red Flash(2HZ)" 2 "Red Flash(1HZ)" 1 "Red On" 0 "Gray On" ;
+SigName: SeatbeltWarningCmd_RM
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Red Flash(2HZ)" 2 "Red Flash(1HZ)" 1 "Red On" 0 "Gray On" ;
+SigName: PassengerSeatOccupySt
+Enum Val:  1 "Occupied" 0 "Not occupied" ;
+SigName: SeatOccupySt_RM
+Enum Val:  1 "Occupied" 0 "Not occupied" ;
+SigName: SeatBeltSt_RL
+Enum Val:  1 "Buckled" 0 "Unbuckled" ;
+SigName: SeatBeltSt_RR
+Enum Val:  1 "Buckled" 0 "Unbuckled" ;
+SigName: SubSys1HeartStatus
+Enum Val:  1 "Abnormal" 0 "Normal" ;
+SigName: VoltEnv
+Enum Val:  1 "True" 0 "False" ;
+SigName: DmLogicEnv
+Enum Val:  1 "True" 0 "False" ;
+SigName: Power0Status
+Enum Val:  15 "Invalid Value" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "WakeUp" 5 "Sleep" 4 "Shutdown" 3 "On" 2 "StartUp" 1 "Off" 0 "Undefined" ;
+SigName: IOPowerStatus
+Enum Val:  15 "Invalid Value" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "WakeUp" 5 "Sleep" 4 "Shutdown" 3 "On" 2 "StartUp" 1 "Off" 0 "Undefined" ;
+SigName: DmAccEnSignal
+Enum Val:  1 "High Electrical Level" 0 "Low Electrical Level" ;
+SigName: DmPwr1EnSignal1
+Enum Val:  1 "High Electrical Level" 0 "Low Electrical Level" ;
+SigName: DmPwr1FaultSignal0
+Enum Val:  1 "High Electrical Level" 0 "Low Electrical Level" ;
+SigName: DmPmu1FaultSignal0
+Enum Val:  1 "High Electrical Level" 0 "Low Electrical Level" ;
+SigName: DmPmu2FaultSignal0
+Enum Val:  1 "High Electrical Level" 0 "Low Electrical Level" ;
+SigName: DmPwr1AdcState0
+Enum Val:  1 "Abnormal" 0 "Normal" ;
+SigName: DmPwr2AdcState0
+Enum Val:  1 "Abnormal" 0 "Normal" ;
+SigName: Pmu1VoltAdcState0
+Enum Val:  1 "Abnormal" 0 "Normal" ;
+SigName: Pmu2VoltAdcState0
+Enum Val:  1 "Abnormal" 0 "Normal" ;
+SigName: LSubSysPwrOnReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "Hardware Wakeup" 1 "Packet Wakeup" 0 "Initializing" ;
+SigName: LRecoveryState
+Enum Val:  1 "In recovery state" 0 "Not in recovery state" ;
+SigName: LPwrOnMonEnable
+Enum Val:  1 "Enable the power-on monitoring status" 0 "Disable the power-on monitoring status" ;
+SigName: SmArbitRes
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Request for arbitration failed" 0 "Request for arbitration succeeded" ;
+SigName: SmFmEnableA
+Enum Val:  1 "Enable FM power-on" 0 "Disable FM power-on" ;
+SigName: SmEnableSwtchSt
+Enum Val:  1 "Do Not Allow Switching Status" 0 "Allow Switching Status" ;
+SigName: SmUpgradeFlag
+Enum Val:  1 "Enable" 0 "Disable" ;
+SigName: SmCommCtlMode
+Enum Val:  1 "Enable" 0 "Disable" ;
+SigName: SmFbdSocPwrOn
+Enum Val:  1 "Enable" 0 "Disable" ;
+SigName: SmOpResult
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Execution Termination" 3 "Execution Timedout" 2 "Execution Succeeded" 1 "Executing" 0 "To be started" ;
+SigName: SmPsmDisableBit
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Prohibit Side AB" 2 "Prohibit Side B" 1 "Prohibit Side A" 0 "Not Prohibited" ;
+SigName: SmHeartbeatSocMap
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "AB side" 2 "B side" 1 "A side" 0 "None" ;
+SigName: IdentifyReq_ADC_GW
+Enum Val:  1 "Request Identify" 0 "No Request" ;
+SigName: APABrakeModeSt
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Abort" 4 "Suspend" 3 "ManeuverFinished" 2 "Active" 1 "Standby" 0 "Init" ;
+SigName: TargetGearRequest_PSC
+Enum Val:  7 "Invalid" 6 "Reserved" 5 "Reserved" 4 "Target gear D" 3 "Target gear N" 2 "Target gear R" 1 "Target gear P" 0 "No Request" ;
+SigName: EPSControlRequest
+Enum Val:  3 "Invalid" 2 "EPS control active" 1 "Request EPS Control" 0 "No Request" ;
+SigName: APA_FunctionIndication
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "PARKING_WORK_MODE_SAPA" 10 "PARKING_WORK_MODE_HPA" 9 "PARKING_WORK_MODE_FTBA" 8 "PARKING_WORK_MODE_NRA" 7 "PARKING_WORK_MODE_PA" 6 "PARKING_WORK_MODE_EPA" 5 "PARKING_WORK_MODE_RCP_STRAIGHT" 4 "PARKING_WORK_MODE_RCP_OUT" 3 "PARKING_WORK_MODE_RCP_IN" 2 "PARKING_WORK_MODE_APA_OUT" 1 "PARKING_WORK_MODE_APA_IN" 0 "PARKING_WORK_MODE_INVALID" ;
+SigName: APA_Parkingspace_Type_Last
+Enum Val:  3 "Incline" 2 "Vertical" 1 "Horizontal" 0 "None" ;
+SigName: APA_Recover_INT_Indication
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Recover_Found Obstacle In Trajectory" 3 "Recover_Door_Closed(Except driver door)" 2 "Reserved" 1 "Recover_Press_Dead man switch" 0 "No Request" ;
+SigName: APA_Parkslot_State
+Enum Val:  3 "Reserved" 2 "Slot_Right" 1 "Slot_Left" 0 "No Slot" ;
+SigName: SysTextinfo_APA
+Enum Val:  127 "Reserved" 126 "Reserved" 125 "Reserved" 124 "Reserved" 123 "Reserved" 122 "Reserved" 121 "Reserved" 120 "Reserved" 119 "Reserved" 118 "Reserved" 117 "Reserved" 116 "Reserved" 115 "Reserved" 114 "Reserved" 113 "Reserved" 112 "Reserved" 111 "Reserved" 110 "Reserved" 109 "Reserved" 108 "Reserved" 107 "Reserved" 106 "Reserved" 105 "Reserved" 104 "Reserved" 103 "Reserved" 102 "Reserved" 101 "Reserved" 100 "Reserved" 99 "Reserved" 98 "Reserved" 97 "Reserved" 96 "Reserved" 95 "Reserved" 94 "APA_NOTIFY_CHARGING_AND_PARKING_EXIT" 93 "APA_NOTIFY_RELEASE_ACC_PEDAL" 92 "APA_NOTIFY_PARKING_OUT_AVAILABLE" 91 "APA_NOTIFY_OVERSPEED_EXIT" 90 "APA_NOTIFY_PARKING_OUT_START" 89 "APA_NOTIFY_PARKING_IN_START" 88 "APA_NOTIFY_CAREFUL_SLOWS_DOWN" 87 "APA_NOTIFY_SEARCH_TIMED_OUT" 86 "APA_NOTIFY_CHARGING" 85 "APA_NOTIFY_STOP_TO_PARK_OUT" 84 "APA_NOTIFY_ENVIRONMENT_ABNORMAL_EXIT" 83 "APA_NOTIFY_TIRE_PRESSURE_ABNORMAL_EXIT" 82 "APA_NOTIFY_INSUFFICIENT_PARKING_SPACE" 81 "APA_NOTIFY_DRIVER_INTERVENTION" 80 "APA_NOTIFY_PARKING_SHIFT_OVERLIMIT" 79 "APA_NOTIFY_PARKING_TIME_OUT" 78 "APA_NOTIFY_INTERRUPTION_TIME_OUT" 77 "APA_NOTIFY_NUMBER_OF_INTERRUPTIONS_OVERLIMIT" 76 "APA_NOTIFY_OTHER_FUNCTION_ACTIVATION" 75 "APA_NOTIFY_TRAJECTORY_OVERRUN" 74 "APA_NOTIFY_EPB_ACTIVE" 73 "APA_NOTIFY_ESP_OFF" 72 "APA_NOTIFY_SPEED_OVERSHOOT" 71 "APA_NOTIFY_CAMERA_OBSTRUCTION_EXIT" 70 "APA_NOTIFY_DEPENDENT_SYSTEM_FAILURE_EXIT" 69 "APA_NOTIFY_SYSTEM_FAILURE_EXIT" 68 "APA_NOTIFY_RADAR_MALFUNCTION_EXIT" 67 "APA_NOTIFY_CAMERA_MALFUNCTION_EXIT" 66 "APA_NOTIFY_TIRE_PRESSURE_ABNORMAL_INHIBIT" 65 "APA_NOTIFY_SPEED_OVER_LIMIT_INHIBIT" 64 "APA_NOTIFY_CAMERA_OBSTRUCTION_INHIBIT" 63 "APA_NOTIFY_DEPENDENT_SYSTEM_FAILURE_INHIBIT" 62 "APA_NOTIFY_SYSTEM_FAILURE_INHIBIT" 61 "APA_NOTIFY_RADAR_MALFUNCTION_INHIBIT" 60 "APA_NOTIFY_CAMERA_MALFUNCTION_INHIBIT" 59 "APA_NOTIFY_MAIN_SWITCH_OFF" 58 "APA_NOTIFY_TARGET_SPACE_UNAVAILABLE_ADJUST" 57 "APA_NOTIFY_SELECT_TARGET_PARKING_ON_IMAGE" 56 "APA_NOTIFY_FOLDING_REARVIEW_MIRRORS" 55 "APA_NOTIFY_ACTIVE_SUCCESS" 54 "APA_NOTIFY_PLAN_COMPUTING_IN_SEARCHING" 53 "APA_NOTIFY_PARKING_OUT_RELEASE_BREAK_CONTINUE" 52 "APA_NOTIFY_PARKING_OUT_COMPLETE" 51 "APA_NOTIFY_PARKING_BACK_OUT_AND_WATCH_OUT" 50 "APA_NOTIFY_PARKING_OUT_RELEASE_BREAK_AND_START" 49 "APA_NOTIFY_PARKING_OUT_BREAK_AND_START" 48 "APA_NOTIFY_PLAN_FAILURE_IN_SEARCHING" 47 "APA_NOTIFY_QUIT" 46 "APA_NOTIFY_QUIT_TAKE_OVER" 45 "APA_NOTIFY_SUSPENSIVE_FASTEN_SEATBELT" 44 "APA_NOTIFY_SUSPENSIVE_CLOSE_TRUNK" 43 "APA_NOTIFY_SUSPENSIVE_CLOSE_HATCH" 42 "APA_NOTIFY_SUSPENSIVE_CLOSE_DOOR" 41 "APA_NOTIFY_SUSPENSIVE_RELEASE_ACC" 40 "APA_NOTIFY_STATIC_OBSTRUCTIVE" 39 "APA_NOTIFY_RELEASE_BREAK_CONTINUE" 38 "APA_NOTIFY_ACC_SUSPENSIVE" 37 "APA_NOTIFY_SEATBELT_SUSPENSIVE" 36 "APA_NOTIFY_TRUNK_OPEN_SUSPENSIVE" 35 "APA_NOTIFY_HATCH_OPEN_SUSPENSIVE" 34 "APA_NOTIFY_DOOR_OPEN_SUSPENSIVE" 33 "APA_NOTIFY_BREAK_SUSPENSIVE" 32 "APA_NOTIFY_ERRATIC_OBSTRUCTIVE" 31 "APA_NOTIFY_PARKING_SUSPENSIVE_NO_BREAK" 30 "APA_NOTIFY_GEAR_SHIFT_UNRESPONSIVE" 29 "APA_NOTIFY_PARKING_CONTINUE" 28 "APA_NOTIFY_COMPLETE" 27 "APA_NOTIFY_PARKING_AND_WATCH_OUT" 26 "APA_NOTIFY_RESERVE1" 25 "APA_NOTIFY_RELEASE_BREAK_START" 24 "APA_NOTIFY_ABORT_HANDSHAKE" 23 "APA_NOTIFY_SLIPING_WARNING" 22 "APA_NOTIFY_BREAK_AND_START" 21 "APA_NOTIFY_UNAVAILABLE_M_GEAR" 20 "APA_NOTIFY_BREAK_THEN_START" 19 "APA_NOTIFY_SYSTEM_FAILURE_IN_SEARCHING" 18 "APA_NOTIFY_SEARCHING_QUIT_USER" 17 "APA_NOTIFY_SEARCHING_QUIT_OVERTIME" 16 "APA_NOTIFY_SEARCHING_QUIT_ENVIRONMENT" 15 "APA_NOTIFY_SEARCHING_QUIT_HIGH_SPD" 14 "APA_NOTIFY_PARKING_SLOT_FOUND" 13 "APA_NOTIFY_SEARCHING" 12 "APA_NOTIFY_FASTEN_SEATBELT_SEARCHING" 11 "APA_NOTIFY_CLOSE_TRUNK_SEARCHING" 10 "APA_NOTIFY_CLOSE_HATCH_SEARCHING" 9 "APA_NOTIFY_CLOSE_DOOR_SEARCHING" 8 "APA_NOTIFY_SLOPE_STEEP" 7 "APA_NOTIFY_SLOW_DOWN_SEARCHING" 6 "APA_NOTIFY_SYSTEM_UNAVAILABLE" 5 "APA_NOTIFY_UNAVAILABLE_ADAS_ON" 4 "APA_NOTIFY_VEH_SPEED_HIGH" 3 "APA_NOTIFY_VEH_NOT_READY" 2 "APA_NOTIFY_HMI_VERSION_UNMATCHED" 1 "APA_NOTIFY_FAILURE" 0 "APA_NOTIFY_NO_REQ" ;
+SigName: LightHornReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: MaxTorqueReqSign_LateralControl
+Enum Val:  1 "Right (Negative)" 0 "Left (Positive)" ;
+SigName: MinTorqueReqSign_LateralControl
+Enum Val:  1 "Right (Negative)" 0 "Left (Positive)" ;
+SigName: WorkingSt_AEB
+Enum Val:  3 "Reserved" 2 "Active" 1 "Standby" 0 "Off" ;
+SigName: ErrorSt_ACC
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: WorkingSt_ACC
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Available" 4 "Shutoff" 3 "Override" 2 "Active" 1 "Stand By" 0 "Off" ;
+SigName: ABPReq
+Enum Val:  1 "Request" 0 "Inactive" ;
+SigName: AWBlevel
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Level4" 3 "Level3" 2 "Level2" 1 "Level1" 0 "inactive" ;
+SigName: ACCFunctionLimitSt
+Enum Val:  1 "Limited" 0 "No limited" ;
+SigName: Mode_AEB
+Enum Val:  7 "Reserved" 6 "RCTB" 5 "FCTB" 4 "EBA" 3 "AEB-CYCLIST" 2 "AEB-VRU" 1 "AEB" 0 "Inactive" ;
+SigName: ErrorSt_FCW
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: SensitivityInd_FCW
+Enum Val:  3 "Reserved" 2 "High" 1 "Normal" 0 "Low" ;
+SigName: WorkingSt_LDP
+Enum Val:  3 "Exit" 2 "Active" 1 "Standby" 0 "Off" ;
+SigName: TakeOverTip_LCK
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: Mode_ELK_Intervention
+Enum Val:  3 "Oncoming" 2 "Kot" 1 "Road edge" 0 "Default" ;
+SigName: ErrorSt_ELK
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: WarningCmd_Line
+Enum Val:  7 "LCK/SACC Middle Intervention" 6 "LCK/SACC Right Intervention" 5 "LCK/SACC Left Intervention" 4 "LDP/ELK Right Intervention" 3 "LDP/ELK Left Intervention" 2 "LDW Right Warning" 1 "LDW Left Warning" 0 "Inactive" ;
+SigName: WorkingSt_SACC
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Active" 2 "Standby" 1 "Ready" 0 "Off" ;
+SigName: ShutdownMode
+Enum Val:  3 "Reserved" 2 "immediate Off" 1 "Fast off" 0 "Soft off" ;
+SigName: BrakePreferReq
+Enum Val:  1 "request" 0 "No request" ;
+SigName: DecToStopReq
+Enum Val:  1 "request" 0 "No request" ;
+SigName: WorkingSt_SGW
+Enum Val:  3 "Failure" 2 "Active" 1 "Standby" 0 "Off" ;
+SigName: WarningCmd_SGW_Trafficlights
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: Ri_Line_Type
+Enum Val:  3 "Reserved" 2 "Dash lane" 1 "Solid lane" 0 "No display" ;
+SigName: NeRi_Line_Type
+Enum Val:  3 "Reserved" 2 "Dash lane" 1 "Solid lane" 0 "No display" ;
+SigName: WarningCmd_ISA
+Enum Val:  3 "Warning3" 2 "Warning2" 1 "Warning1" 0 "Inactive" ;
+SigName: SysTextinfo_IFC
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "SACC function has been activated" 1 "ACC function has been activated" 0 "No display" ;
+SigName: HighbeamReq_IHC
+Enum Val:  1 "On" 0 "Off" ;
+SigName: MPCBliSts
+Enum Val:  1 "Blind" 0 "No Blind" ;
+SigName: ObjectSelect
+Enum Val:  1 "Target object selected" 0 "No object" ;
+SigName: CruiseStatus_SACC
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: TakeOverReq
+Enum Val:  1 "Request" 0 "Inactive" ;
+SigName: ErrorSt_FCW_IBC
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: WarningCmd_LDW
+Enum Val:  3 "Reserved" 2 "RightWarning" 1 "LeftWarning" 0 "Inactive" ;
+SigName: SensitivityInd_LDW
+Enum Val:  3 "Reserved" 2 "High" 1 "Normal" 0 "Low" ;
+SigName: ADC_SWupgradeSt
+Enum Val:  3 "Reserved" 2 "Upgrade completed" 1 "Prepare to upgrade" 0 "Non-upgrade mode" ;
+SigName: LDWLDP_Response
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "LDW and LDP setting" 0 "LDW setting" ;
+SigName: ErrorSt_ASL
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: ADAS_FrntTar1Typ_ACC
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Motor/Bicycle" 2 "Truck" 1 "Car" 0 "No Display" ;
+SigName: ADAS_RiFrntTarTyp_ACC
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Motor/Bicycle" 2 "Truck" 1 "Car" 0 "No Display" ;
+SigName: AC_DeiceRunIndication
+Enum Val:  3 "Reserved" 2 "Deiceing" 1 "Deice monitoring" 0 "OFF" ;
+SigName: AC_FanRequest
+Enum Val:  3 "Reserved" 2 "High" 1 "Low" 0 "Off" ;
+SigName: AC_Status
+Enum Val:  3 "Reserved" 2 "Failure" 1 "Warning" 0 "Normal" ;
+SigName: WorkingSt_AC
+Enum Val:  1 "On" 0 "Off" ;
+SigName: SYNCMode
+Enum Val:  1 "On" 0 "Off" ;
+SigName: BlowLevel
+Enum Val:  15 "Invalid value" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Level 0" 7 "Level 7" 6 "Level 6" 5 "Level 5" 4 "Level 4" 3 "Level 3" 2 "Level 2" 1 "Level 1" 0 "Inactive" ;
+SigName: Coldingmode_ATC
+Enum Val:  1 "On" 0 "Off" ;
+SigName: FRSRECMode
+Enum Val:  3 "Reserved" 2 "REC" 1 "FRS" 0 "Inactive" ;
+SigName: WindowHeatReq_Rear
+Enum Val:  1 "Request" 0 "No Request" ;
+SigName: AC_TMHeatLevelReq
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "3 kw" 2 "2 kw" 1 "1 kw" 0 "0 kw" ;
+SigName: heatingmode_ATC
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "on" 0 "Off" ;
+SigName: RCF_ACPower
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "On Failure" 3 "On Success" 2 "Off Failure" 1 "Off Success" 0 "Inactive" ;
+SigName: RCF_BlowLevelSet
+Enum Val:  3 "Reserved" 2 "Set Failure" 1 "Set Success" 0 "Inactive" ;
+SigName: RCF_BLWModeSet
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "DEF Failure" 9 "DEF Success" 8 "Foot/DEF Failure" 7 "Foot/DEF Success" 6 "Foot Failure" 5 "Foot Success" 4 "B/L Failure" 3 "B/L Success" 2 "Face Failure" 1 "Face Success" 0 "Inactive" ;
+SigName: FRSREC_RemoteControlFeedback
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "REC Failure" 3 "REC Success" 2 "FRS Failure" 1 "FRS Success" 0 "Inactive" ;
+SigName: AC_D_EWP_Post_running_mode
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Mode4-Speed 6776 rpm for 12 minutes" 3 "Mode3-Speed 6776 rpm for 9 minutes" 2 "Mode2-Speed 6776 rpm for 6 minutes" 1 "Mode1-Speed 6776 rpm for 3 minutes" 0 "No post running" ;
+SigName: AC_VCU_CMV1PosSetReq
+Enum Val:  255 "Reserved" 254 "Reserved" 253 "Reserved" 252 "Reserved" 251 "Reserved" 250 "Reserved" 249 "Reserved" 248 "Reserved" 247 "Reserved" 246 "Reserved" 245 "Reserved" 244 "Reserved" 243 "Reserved" 242 "Reserved" 241 "Reserved" 240 "Reserved" 239 "Reserved" 238 "Reserved" 237 "Reserved" 236 "Reserved" 235 "Reserved" 234 "Reserved" 233 "Reserved" 232 "Reserved" 231 "Reserved" 230 "Reserved" 229 "Reserved" 228 "Reserved" 227 "Reserved" 226 "Reserved" 225 "Reserved" 224 "Reserved" 223 "Reserved" 222 "Reserved" 221 "Reserved" 220 "Reserved" 219 "Reserved" 218 "Reserved" 217 "Reserved" 216 "Reserved" 215 "Reserved" 214 "Reserved" 213 "Reserved" 212 "Reserved" 211 "Reserved" 210 "Reserved" 209 "Reserved" 208 "Reserved" 207 "Reserved" 206 "Reserved" 205 "Reserved" 204 "Reserved" 203 "Reserved" 202 "Reserved" 201 "Reserved" 200 "Reserved" 199 "Reserved" 198 "Reserved" 197 "Reserved" 196 "Reserved" 195 "Reserved" 194 "Reserved" 193 "Reserved" 192 "Reserved" 191 "Reserved" 190 "Reserved" 189 "Reserved" 188 "Reserved" 187 "Reserved" 186 "Reserved" 185 "Reserved" 184 "Reserved" 183 "Reserved" 182 "Reserved" 181 "Reserved" 180 "Reserved" 179 "Reserved" 178 "Reserved" 177 "Reserved" 176 "Reserved" 175 "Reserved" 174 "Reserved" 173 "Reserved" 172 "Reserved" 171 "Reserved" 170 "Reserved" 169 "Reserved" 168 "Reserved" 167 "Reserved" 166 "Reserved" 165 "Reserved" 164 "Reserved" 163 "Reserved" 162 "Reserved" 161 "Reserved" 160 "Reserved" 159 "Reserved" 158 "Reserved" 157 "Reserved" 156 "Reserved" 155 "Reserved" 154 "Reserved" 153 "Reserved" 152 "Reserved" 151 "Reserved" 150 "Reserved" 149 "Reserved" 148 "Reserved" 147 "Reserved" 146 "Reserved" 145 "Reserved" 144 "Reserved" 143 "Reserved" 142 "Reserved" 141 "Reserved" 140 "Reserved" 139 "Reserved" 138 "Reserved" 137 "Reserved" 136 "Reserved" 135 "Reserved" 134 "Reserved" 133 "Reserved" 132 "Reserved" 131 "Reserved" 130 "Reserved" 129 "Reserved" 128 "Reserved" 127 "Reserved" 126 "Reserved" 125 "Reserved" 124 "Reserved" 123 "Reserved" 122 "Reserved" 121 "Reserved" 120 "Reserved" 119 "Reserved" 118 "Reserved" 117 "Reserved" 116 "Reserved" 115 "Reserved" 114 "Reserved" 113 "Reserved" 112 "Reserved" 111 "Reserved" 110 "Reserved" 109 "Reserved" 108 "Reserved" 107 "Reserved" 106 "Reserved" 105 "Reserved" 104 "Reserved" 103 "Reserved" 102 "Reserved" 101 "Reserved" 100 "Reserved" 99 "Reserved" 98 "Reserved" 97 "Reserved" 96 "Reserved" 95 "Reserved" 94 "Reserved" 93 "Reserved" 92 "Reserved" 91 "Reserved" 90 "Reserved" 89 "Reserved" 88 "Reserved" 87 "Reserved" 86 "Reserved" 85 "Reserved" 84 "Reserved" 83 "Reserved" 82 "Reserved" 81 "Reserved" 80 "Reserved" 79 "Reserved" 78 "Reserved" 77 "Reserved" 76 "Reserved" 75 "Reserved" 74 "Reserved" 73 "Reserved" 72 "Reserved" 71 "Reserved" 70 "Reserved" 69 "Reserved" 68 "Reserved" 67 "Reserved" 66 "Reserved" 65 "Reserved" 64 "Reserved" 63 "Reserved" 62 "Reserved" 61 "Reserved" 60 "Reserved" 59 "Reserved" 58 "Reserved" 57 "Reserved" 56 "Reserved" 55 "Reserved" 54 "Reserved" 53 "Reserved" 52 "Reserved" 51 "Reserved" 50 "Reserved" 49 "Reserved" 48 "Reserved" 47 "Reserved" 46 "Reserved" 45 "Reserved" 44 "Reserved" 43 "Reserved" 42 "Reserved" 41 "Reserved" 40 "Reserved" 39 "Reserved" 38 "Reserved" 37 "Reserved" 36 "Reserved" 35 "Reserved" 34 "Reserved" 33 "Reserved" 32 "Reserved" 31 "Reserved" 30 "Reserved" 29 "Reserved" 28 "Reserved" 27 "Reserved" 26 "Reserved" 25 "Reserved" 24 "Reserved" 23 "Reserved" 22 "Reserved" 21 "Reserved" 20 "Reserved" 19 "Reserved" 18 "Reserved" 17 "Reserved" 16 "Reserved" 15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Mode8" 6 "Mode7" 5 "Mode6" 4 "Mode5" 3 "Mode4" 2 "Mode3" 1 "Mode2" 0 "Mode1" ;
+SigName: VentilationFunctionByRMKeyInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: SelfDryingFunctionInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: ACFilterReplacementResetFeedback
+Enum Val:  3 "Reserved" 2 "Reset Failure" 1 "Reset Success" 0 "Inactive" ;
+SigName: PopSmartPurificaionStart
+Enum Val:  1 "Pop Up" 0 "Not Pop Up" ;
+SigName: ExtremeHotInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: AutoDefogInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: ACTempLevelStatus
+Enum Val:  31 "Reserved" 30 "Reserved" 29 "Reserved" 28 "Reserved" 27 "Reserved" 26 "Reserved" 25 "Reserved" 24 "Reserved" 23 "Reserved" 22 "Reserved" 21 "Reserved" 20 "Reserved" 19 "Reserved" 18 "Reserved" 17 "Level 17" 16 "Level 16" 15 "Level 15" 14 "Level 14" 13 "Level 13" 12 "Level 12" 11 "Level 11" 10 "Level 10" 9 "Level 9" 8 "Level 8" 7 "Level 7" 6 "Level 6" 5 "Level 5" 4 "Level 4" 3 "Level 3" 2 "Level 2" 1 "Level 1" 0 "Inactive" ;
+SigName: ResetRequest
+Enum Val:  1 "Request" 0 "No request" ;
+SigName: ACEvaporatorTempSensorFaultSt
+Enum Val:  3 "Over Range" 2 "Short Power" 1 "Short Ground" 0 "Normal" ;
+SigName: ACInCarTempSensorFaultSt
+Enum Val:  3 "Over Range" 2 "Short Power" 1 "Short Ground" 0 "Normal" ;
+SigName: LCCOutWaterTempSensorHVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: LCCCoolingTempSensorHVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: PColdWarmMotorFbHVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: AirOutCoolPressSensorLVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: AmbientTempSensorLVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: EvaporatorTempSensorLVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: InCarTempSensorLVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: PTCOutWaterTempSensorLVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: AirOutTempSensorLVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: InhalePressSensorLVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: InhaleTempSensorLVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: DTempMotorOutCtrlFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: DTempMotorFbHVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: ModeMotorFbLVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: CycleMotorOutCtrlFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: CycleMotorFbHVFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: DamperMotorMode
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Defrost" 3 "Foot and Defrost" 2 "Foot" 1 "Face and Foot" 0 "Face" ;
+SigName: BlowerRelay
+Enum Val:  1 "On" 0 "off" ;
+SigName: MotorCoolSysToolStatus
+Enum Val:  1 "Error" 0 "Normal" ;
+SigName: PositionLightFaultSt_front
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: ElectricReleaseDoorFaultSt_FL
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: LowBeamErrorSt_Right
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: HighBeamErrorSt_Left
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: AntiTheftStInner
+Enum Val:  7 "Reserved" 6 "FULSUR" 5 "TBSUR" 4 "Reserved" 3 "Alarm" 2 "Reserved" 1 "SUR" 0 "IDLE" ;
+SigName: DayRunningLightFalutSt_R
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: ElectricReleaseDoorFaultSt_RL
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: TurningSWSt_right
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: TurningWorkSt_Right
+Enum Val:  1 "Satisfied" 0 "Not satisfied" ;
+SigName: TurningLightInd_Right
+Enum Val:  1 "On" 0 "Off" ;
+SigName: TurningLightFaultSt_Right
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: SeatHeatFaultSt_Driver
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: SeatVentFaultSt_Driver
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: LogoLightFaultSt
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: RearFogLightFaultSt
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: WashSysSt_Front
+Enum Val:  1 "On" 0 "Off" ;
+SigName: SteeringWheelNTCFaultSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: SeatHeatNTCFaultSt_Driver
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: BrakeLightFaultSt_highPos
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: BrakeLightFaultSt_R
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: BCM_ExitRemoteOnReason
+Enum Val:  7 "Reserved" 6 "LocalLock" 5 "LocalUnlock" 4 "UDSForceOff" 3 "Timeout" 2 "PButtonOff" 1 "CGWReq" 0 "Inactive" ;
+SigName: LuggageAutoUnlockFunInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: DoorSwitchInsidelightSt
+Enum Val:  1 "On" 0 "Off" ;
+SigName: RemoteUnlockSouce
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: NearCarUnlockFunInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: InsideLightSt
+Enum Val:  1 "On" 0 "Off" ;
+SigName: DoorUnlockSource
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Near Car Unlock BLE" 10 "Unlock By Thermal Runaway" 9 "Unlock By Crash" 8 "False Lock Prevention" 7 "Inside Door Switch Unlock" 6 "PE Unlock" 5 "Near Car Unlock RKE" 4 "HMI Unlock" 3 "Remote Control Unlock" 2 "BLE Unlock" 1 "RKE Unlock" 0 "Inactive" ;
+SigName: PButtonPressTip
+Enum Val:  1 "Press P Button to IGOFF" 0 "No Tip" ;
+SigName: FRWindowFaultSt
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: RRWindowFaultSt
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: WindowsCtrlByPEInd
+Enum Val:  1 "Not by PE" 0 "By PE" ;
+SigName: NotFindCIDAlert_PEPS
+Enum Val:  3 "Reserved" 2 "No CID in the car when smart start up" 1 "No CID inside the car when leaving" 0 "No alert" ;
+SigName: LockDoorNotCloseAlert_PEPS
+Enum Val:  1 "Alert" 0 "No Alert" ;
+SigName: WinOpenClsReqByRKEKey
+Enum Val:  3 "Reserved" 2 "Close" 1 "Open" 0 "Inactive" ;
+SigName: PowerMode
+Enum Val:  15 "Invalid value" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Running" 4 "IgnitionOn" 3 "Reserved" 2 "Reserved" 1 "Reserved" 0 "Off" ;
+SigName: WiperFaultSt
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: RMKeyButtonSt
+Enum Val:  3 "LuggageDoorOpen button pressed" 2 "Unlock button pressed" 1 "Lock button pressed" 0 "Inactive" ;
+SigName: SecurityVerificationError_BCM
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: AntiTheftSt
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Alarm" 2 "Surveillance" 1 "Engagement" 0 "Idle" ;
+SigName: WirelessChargeFunctionReq
+Enum Val:  3 "Reserved" 2 "Enable" 1 "Disable" 0 "inactive" ;
+SigName: BLE_DoorLock
+Enum Val:  3 "Reserved" 2 "Bluetooth Door lock failure" 1 "Bluetooth Door lock success" 0 "Inactive" ;
+SigName: SeatVentFaultSt_RL
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: HighpressureTankPortUnlockReq
+Enum Val:  1 "Requestt" 0 "No request" ;
+SigName: HornHonkEnaSt
+Enum Val:  1 "Enable" 0 "Disable" ;
+SigName: ChildSafeLockSt_L_Door
+Enum Val:  1 "Lock" 0 "Unlock" ;
+SigName: ChildSafeLockFunSt_L_Win
+Enum Val:  1 "On" 0 "Off" ;
+SigName: RKEKeyLocation1
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Inside Car" 6 "Luggage PE" 5 "Reserved" 4 "Door PE" 3 "Luggage Welcome" 2 "Reserved" 1 "Door Welcome" 0 "Invalid" ;
+SigName: Lock
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Leave Car Lock BLE" 7 "Relock Secondary By No Remote" 6 "Relock Secondary By Remote" 5 "Leave Car Lock RKE" 4 "HMI Lock" 3 "Remote Control Lock" 2 "BLE Lock" 1 "RKE Lock" 0 "Inactive" ;
+SigName: BluetoothKeyLocation
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "PEPSMixArea" 8 "ConnectingArea" 7 "Inside Car" 6 "Luggage PE" 5 "Reserved" 4 "Door PE" 3 "Luggage Welcome" 2 "Reserved" 1 "Door Welcome" 0 "Unconnected" ;
+SigName: BluetoothLuggageCmd
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "Open" 1 "Close" 0 "No Request" ;
+SigName: BluetoothFindCarModeCmd
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "Mode 2" 1 "Mode 1" 0 "No Request" ;
+SigName: BatteryCorrectTip
+Enum Val:  1 "Tip" 0 "No Tip" ;
+SigName: BMS_ChargeStatus
+Enum Val:  3 "Abnormal Charge Fault(Reserved)" 2 "Normal Charge finish" 1 "Charging" 0 "Idle" ;
+SigName: BMS_HeatingRequest
+Enum Val:  1 "Request" 0 "No request" ;
+SigName: BMS_PrechargeContactorCoilState
+Enum Val:  1 "On" 0 "Off" ;
+SigName: BMS_MainMinusContactorCoilFault
+Enum Val:  3 "Short to battery" 2 "Short to ground" 1 "Open Circuit" 0 "No Fault" ;
+SigName: BMS_ChargePlusContactorCoilFault
+Enum Val:  3 "Short to battery" 2 "Short to ground" 1 "Open Circuit" 0 "No Fault" ;
+SigName: BMS_MainPlusContactorFault
+Enum Val:  3 "Reserved" 2 "Always close" 1 "Always open" 0 "No Fault" ;
+SigName: BMS_ChargePlusContactorFault
+Enum Val:  3 "Reserved" 2 "Always close" 1 "Always open" 0 "No Fault" ;
+SigName: InsulationMonitorWarning
+Enum Val:  3 "Reserved" 2 "First Warning" 1 "Second Warning" 0 "Normal" ;
+SigName: BMS_ChargeStationStatus
+Enum Val:  3 "Fault" 2 "Itiative Stop" 1 "Working" 0 "Not Working" ;
+SigName: BMS_WorkingMode
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Failure" 5 "800V" 4 "400V Parallel" 3 "400V B" 2 "400V A" 1 "Default" 0 "Initial" ;
+SigName: BMS_InitialSOCJumpFlag
+Enum Val:  1 "Active" 0 "No Active" ;
+SigName: BMS_ChargerMode
+Enum Val:  255 "Reserved" 254 "Reserved" 253 "Reserved" 252 "Reserved" 251 "Reserved" 250 "Reserved" 249 "Reserved" 248 "Reserved" 247 "Reserved" 246 "Reserved" 245 "Reserved" 244 "Reserved" 243 "Reserved" 242 "Reserved" 241 "Reserved" 240 "Reserved" 239 "Reserved" 238 "Reserved" 237 "Reserved" 236 "Reserved" 235 "Reserved" 234 "Reserved" 233 "Reserved" 232 "Reserved" 231 "Reserved" 230 "Reserved" 229 "Reserved" 228 "Reserved" 227 "Reserved" 226 "Reserved" 225 "Reserved" 224 "Reserved" 223 "Reserved" 222 "Reserved" 221 "Reserved" 220 "Reserved" 219 "Reserved" 218 "Reserved" 217 "Reserved" 216 "Reserved" 215 "Reserved" 214 "Reserved" 213 "Reserved" 212 "Reserved" 211 "Reserved" 210 "Reserved" 209 "Reserved" 208 "Reserved" 207 "Reserved" 206 "Reserved" 205 "Reserved" 204 "Reserved" 203 "Reserved" 202 "Reserved" 201 "Reserved" 200 "Reserved" 199 "Reserved" 198 "Reserved" 197 "Reserved" 196 "Reserved" 195 "Reserved" 194 "Reserved" 193 "Reserved" 192 "Reserved" 191 "Reserved" 190 "Reserved" 189 "Reserved" 188 "Reserved" 187 "Reserved" 186 "Reserved" 185 "Reserved" 184 "Reserved" 183 "Reserved" 182 "Reserved" 181 "Reserved" 180 "Reserved" 179 "Reserved" 178 "Reserved" 177 "Reserved" 176 "Reserved" 175 "Reserved" 174 "Reserved" 173 "Reserved" 172 "Reserved" 171 "Reserved" 170 "Reserved" 169 "Reserved" 168 "Reserved" 167 "Reserved" 166 "Reserved" 165 "Reserved" 164 "Reserved" 163 "Reserved" 162 "Reserved" 161 "Reserved" 160 "Reserved" 159 "Reserved" 158 "Reserved" 157 "Reserved" 156 "Reserved" 155 "Reserved" 154 "Reserved" 153 "Reserved" 152 "Reserved" 151 "Reserved" 150 "Reserved" 149 "Reserved" 148 "Reserved" 147 "Reserved" 146 "Reserved" 145 "Reserved" 144 "Reserved" 143 "Reserved" 142 "Reserved" 141 "Reserved" 140 "Reserved" 139 "Reserved" 138 "Reserved" 137 "Reserved" 136 "Reserved" 135 "Reserved" 134 "Reserved" 133 "Reserved" 132 "Reserved" 131 "Reserved" 130 "Reserved" 129 "Reserved" 128 "Reserved" 127 "Reserved" 126 "Reserved" 125 "Reserved" 124 "Reserved" 123 "Reserved" 122 "Reserved" 121 "Reserved" 120 "Reserved" 119 "Reserved" 118 "Reserved" 117 "Reserved" 116 "Reserved" 115 "Reserved" 114 "Reserved" 113 "Reserved" 112 "Reserved" 111 "Reserved" 110 "Reserved" 109 "Reserved" 108 "Reserved" 107 "Reserved" 106 "Reserved" 105 "Reserved" 104 "Reserved" 103 "Reserved" 102 "Reserved" 101 "Reserved" 100 "Reserved" 99 "Reserved" 98 "Reserved" 97 "Reserved" 96 "Reserved" 95 "Reserved" 94 "Reserved" 93 "Reserved" 92 "Reserved" 91 "Reserved" 90 "Reserved" 89 "Reserved" 88 "Reserved" 87 "Reserved" 86 "Reserved" 85 "Reserved" 84 "Reserved" 83 "Reserved" 82 "Reserved" 81 "Reserved" 80 "Reserved" 79 "Reserved" 78 "Reserved" 77 "Reserved" 76 "Reserved" 75 "Reserved" 74 "Reserved" 73 "Reserved" 72 "Reserved" 71 "Reserved" 70 "Reserved" 69 "Reserved" 68 "Reserved" 67 "Reserved" 66 "Reserved" 65 "Reserved" 64 "Reserved" 63 "Reserved" 62 "Reserved" 61 "Reserved" 60 "Reserved" 59 "Reserved" 58 "Reserved" 57 "Reserved" 56 "Reserved" 55 "Reserved" 54 "Reserved" 53 "Reserved" 52 "Reserved" 51 "Reserved" 50 "Reserved" 49 "Reserved" 48 "Reserved" 47 "Reserved" 46 "Reserved" 45 "Reserved" 44 "Reserved" 43 "Reserved" 42 "Reserved" 41 "Reserved" 40 "Reserved" 39 "Reserved" 38 "Reserved" 37 "Reserved" 36 "Reserved" 35 "Reserved" 34 "Reserved" 33 "Reserved" 32 "Reserved" 31 "Reserved" 30 "Reserved" 29 "Reserved" 28 "Reserved" 27 "Reserved" 26 "Reserved" 25 "Reserved" 24 "Reserved" 23 "Reserved" 22 "Reserved" 21 "Reserved" 20 "Reserved" 19 "Reserved" 18 "Reserved" 17 "Reserved" 16 "Reserved" 15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "Current Mode" 1 "Voltage Mode" 0 "Reserved" ;
+SigName: BSM_SOCAbnormal
+Enum Val:  3 "Reserved" 2 "Too low" 1 "Too high" 0 "Normal" ;
+SigName: BSM_OverTempError
+Enum Val:  3 "Reserved" 2 "Unbelievable" 1 "Over temperature" 0 "Normal" ;
+SigName: BSM_ConnectSt
+Enum Val:  3 "Reserved" 2 "Unbelievable" 1 "Abnormal" 0 "Normal" ;
+SigName: CCS_ChargePermission
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Permit" 0 "Forbid" ;
+SigName: CRO_ChargeStationReady
+Enum Val:  255 "Invalid" 254 "Not in parameter configuration stage" 253 "Reserved" 252 "Reserved" 251 "Reserved" 250 "Reserved" 249 "Reserved" 248 "Reserved" 247 "Reserved" 246 "Reserved" 245 "Reserved" 244 "Reserved" 243 "Reserved" 242 "Reserved" 241 "Reserved" 240 "Reserved" 239 "Reserved" 238 "Reserved" 237 "Reserved" 236 "Reserved" 235 "Reserved" 234 "Reserved" 233 "Reserved" 232 "Reserved" 231 "Reserved" 230 "Reserved" 229 "Reserved" 228 "Reserved" 227 "Reserved" 226 "Reserved" 225 "Reserved" 224 "Reserved" 223 "Reserved" 222 "Reserved" 221 "Reserved" 220 "Reserved" 219 "Reserved" 218 "Reserved" 217 "Reserved" 216 "Reserved" 215 "Reserved" 214 "Reserved" 213 "Reserved" 212 "Reserved" 211 "Reserved" 210 "Reserved" 209 "Reserved" 208 "Reserved" 207 "Reserved" 206 "Reserved" 205 "Reserved" 204 "Reserved" 203 "Reserved" 202 "Reserved" 201 "Reserved" 200 "Reserved" 199 "Reserved" 198 "Reserved" 197 "Reserved" 196 "Reserved" 195 "Reserved" 194 "Reserved" 193 "Reserved" 192 "Reserved" 191 "Reserved" 190 "Reserved" 189 "Reserved" 188 "Reserved" 187 "Reserved" 186 "Reserved" 185 "Reserved" 184 "Reserved" 183 "Reserved" 182 "Reserved" 181 "Reserved" 180 "Reserved" 179 "Reserved" 178 "Reserved" 177 "Reserved" 176 "Reserved" 175 "Reserved" 174 "Reserved" 173 "Reserved" 172 "Reserved" 171 "Reserved" 170 "Ready" 169 "Reserved" 168 "Reserved" 167 "Reserved" 166 "Reserved" 165 "Reserved" 164 "Reserved" 163 "Reserved" 162 "Reserved" 161 "Reserved" 160 "Reserved" 159 "Reserved" 158 "Reserved" 157 "Reserved" 156 "Reserved" 155 "Reserved" 154 "Reserved" 153 "Reserved" 152 "Reserved" 151 "Reserved" 150 "Reserved" 149 "Reserved" 148 "Reserved" 147 "Reserved" 146 "Reserved" 145 "Reserved" 144 "Reserved" 143 "Reserved" 142 "Reserved" 141 "Reserved" 140 "Reserved" 139 "Reserved" 138 "Reserved" 137 "Reserved" 136 "Reserved" 135 "Reserved" 134 "Reserved" 133 "Reserved" 132 "Reserved" 131 "Reserved" 130 "Reserved" 129 "Reserved" 128 "Reserved" 127 "Reserved" 126 "Reserved" 125 "Reserved" 124 "Reserved" 123 "Reserved" 122 "Reserved" 121 "Reserved" 120 "Reserved" 119 "Reserved" 118 "Reserved" 117 "Reserved" 116 "Reserved" 115 "Reserved" 114 "Reserved" 113 "Reserved" 112 "Reserved" 111 "Reserved" 110 "Reserved" 109 "Reserved" 108 "Reserved" 107 "Reserved" 106 "Reserved" 105 "Reserved" 104 "Reserved" 103 "Reserved" 102 "Reserved" 101 "Reserved" 100 "Reserved" 99 "Reserved" 98 "Reserved" 97 "Reserved" 96 "Reserved" 95 "Reserved" 94 "Reserved" 93 "Reserved" 92 "Reserved" 91 "Reserved" 90 "Reserved" 89 "Reserved" 88 "Reserved" 87 "Reserved" 86 "Reserved" 85 "Reserved" 84 "Reserved" 83 "Reserved" 82 "Reserved" 81 "Reserved" 80 "Reserved" 79 "Reserved" 78 "Reserved" 77 "Reserved" 76 "Reserved" 75 "Reserved" 74 "Reserved" 73 "Reserved" 72 "Reserved" 71 "Reserved" 70 "Reserved" 69 "Reserved" 68 "Reserved" 67 "Reserved" 66 "Reserved" 65 "Reserved" 64 "Reserved" 63 "Reserved" 62 "Reserved" 61 "Reserved" 60 "Reserved" 59 "Reserved" 58 "Reserved" 57 "Reserved" 56 "Reserved" 55 "Reserved" 54 "Reserved" 53 "Reserved" 52 "Reserved" 51 "Reserved" 50 "Reserved" 49 "Reserved" 48 "Reserved" 47 "Reserved" 46 "Reserved" 45 "Reserved" 44 "Reserved" 43 "Reserved" 42 "Reserved" 41 "Reserved" 40 "Reserved" 39 "Reserved" 38 "Reserved" 37 "Reserved" 36 "Reserved" 35 "Reserved" 34 "Reserved" 33 "Reserved" 32 "Reserved" 31 "Reserved" 30 "Reserved" 29 "Reserved" 28 "Reserved" 27 "Reserved" 26 "Reserved" 25 "Reserved" 24 "Reserved" 23 "Reserved" 22 "Reserved" 21 "Reserved" 20 "Reserved" 19 "Reserved" 18 "Reserved" 17 "Reserved" 16 "Reserved" 15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "Reserved" 1 "Reserved" 0 "Not Ready" ;
+SigName: F_TemLow
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_CellVolLow
+Enum Val:  3 "Thied Warning" 2 "Second Warning" 1 "First Warning" 0 "Normal" ;
+SigName: F_SOCHigh
+Enum Val:  3 "Thied Warning" 2 "Second Warning" 1 "First Warning" 0 "Normal" ;
+SigName: F_SOCLowCritical
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_DCChgCurHigh
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_SOHLow
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_ChgCurHigh
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_CurSensor
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_OutletTempSensor
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_LVBattVol
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_CellVolSam
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_ChgPow
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_ACDCCur
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_CANFail
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_HCUMsg
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: F_HVBatSysVolLow
+Enum Val:  3 "Thied Warning" 2 "Second Warning" 1 "First Warning" 0 "Normal" ;
+SigName: F_CellDevHigh
+Enum Val:  3 "Thied Warning" 2 "Second Warning" 1 "First Warning" 0 "Normal" ;
+SigName: F_SOCLow
+Enum Val:  3 "Thied Warning" 2 "Second Warning" 1 "First Warning" 0 "Normal" ;
+SigName: BEM_00Timeout
+Enum Val:  3 "Reserved" 2 "Unbelievable" 1 "Timeout" 0 "Normal" ;
+SigName: BEM_CTSCMLTimeout
+Enum Val:  3 "Reserved" 2 "Unbelievable" 1 "Timeout" 0 "Normal" ;
+SigName: BEM_CCSTimeout
+Enum Val:  3 "Reserved" 2 "Unbelievable" 1 "Timeout" 0 "Normal" ;
+SigName: CEM_BRMTimeout
+Enum Val:  3 "Reserved" 2 "Unbelievable" 1 "Timeout" 0 "Normal" ;
+SigName: CEM_BROTimeout
+Enum Val:  3 "Reserved" 2 "Unbelievable" 1 "Timeout" 0 "Normal" ;
+SigName: CEM_BCLTimeout
+Enum Val:  3 "Reserved" 2 "Unbelievable" 1 "Timeout" 0 "Normal" ;
+SigName: CEM_BSDTimeout
+Enum Val:  3 "Reserved" 2 "Unbelievable" 1 "Timeout" 0 "Normal" ;
+SigName: CGW_CamFOV_HeatReq
+Enum Val:  1 "Request" 0 "No Request" ;
+SigName: CGW_KeyLocateReq
+Enum Val:  1 "Request" 0 "No Request" ;
+SigName: CGW_LogoLightCmd
+Enum Val:  1 "ON" 0 "OFF" ;
+SigName: CGW_LightLevelAdj
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Level4" 3 "Level3" 2 "Level2" 1 "Level1" 0 "Level0" ;
+SigName: CGW_WindowHeatReq_Front
+Enum Val:  1 "Request" 0 "No Request" ;
+SigName: CGW_AllDoorLockReq
+Enum Val:  3 "Reserved" 2 "Unlock" 1 "Lock" 0 "Inactive" ;
+SigName: CGW_WashSwitchCmd_Front
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: CGW_RemoteFindCarCmd
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "Mode 2" 1 "Mode 1" 0 "No Request" ;
+SigName: CGW_TurningLightFrequency_Ctrl
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "800" 3 "400" 2 "200" 1 "100ms" 0 "Inactive" ;
+SigName: CGW_FRDoorLockReq
+Enum Val:  3 "Reserved" 2 "unlock" 1 "lock" 0 "Inactive" ;
+SigName: CGW_RRDoorLockReq
+Enum Val:  3 "Reserved" 2 "unlock" 1 "lock" 0 "Inactive" ;
+SigName: CGW_FRDoorLockElecReleaseReq
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: CGW_RRDoorLockElecReleaseReq
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: CGW_RearPositionLightCmd
+Enum Val:  1 "ON" 0 "OFF" ;
+SigName: CGW_ChildSafeLockFunSet_R_Win
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: CGW_HornSoundgReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: CGW_SeatHeatLevel_RL_Set
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Level 3" 2 "Level 2" 1 "Level 1" 0 "Off" ;
+SigName: RemoteMode
+Enum Val:  1 "Remote mode" 0 "No remote mode" ;
+SigName: CGW_SeatHeatLevel_Driver_Set
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Level 3" 2 "Level 2" 1 "Level 1" 0 "Off" ;
+SigName: CGW_SeatVentLevel_Driver_Set
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Level 3" 2 "Level 2" 1 "Level 1" 0 "Off" ;
+SigName: CGW_PSCUSeatStopMoveReq
+Enum Val:  1 "Request" 0 "No_Request" ;
+SigName: CGW_SeatVentLevel_RR_Set
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Level 3" 2 "Level 2" 1 "Level 1" 0 "Off" ;
+SigName: CGW_ChildSafeLockCmd_R_Door
+Enum Val:  3 "Reserved" 2 "Lock" 1 "Unlock" 0 "Inactive" ;
+SigName: CGW_DSCUPositionCmd
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Customize position" 3 "Welcome position" 2 "Rest position" 1 "Driver position" 0 "Inactive" ;
+SigName: CGW_EffectivePlayReq
+Enum Val:  7 "OFF" 6 "Charging Gun Disconnect Light Siginal" 5 "Charging Handshake Light Siginal" 4 "Charging Gun Connect Light Siginal" 3 "Welcome Light Siginal" 2 "Lock Light Siginal" 1 "Unlock Light Siginal" 0 "Inactive" ;
+SigName: CGW_EasyInOutFunSet_PSCU
+Enum Val:  3 "Reserved" 2 "Enable" 1 "Disable" 0 "Inactive" ;
+SigName: CGW_NearCarUnlockFunSet
+Enum Val:  3 "Reserved" 2 "Enable" 1 "Disable" 0 "Inactive" ;
+SigName: CGW_OutsideLightFaultRemind
+Enum Val:  1 "Fault" 0 "No Fault" ;
+SigName: CGW_HighBeamAutoSt
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_CamFOV_HeatSt
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_RearMirrorFoldFunctionInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_OutsideRearMirrorHeatSt
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_CarLockWindowsCloseFunInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_LogoLightFunctionInd
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: CGW_WelcomelightFunctionInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_MirrorFoldSt_FL
+Enum Val:  7 "Error stop" 6 "Reserved" 5 "Reserved" 4 "Fold finfish" 3 "Folding" 2 "Unfold finish" 1 "Unfolding" 0 "Inactive" ;
+SigName: CGW_MirrorFoldSt_ALL
+Enum Val:  7 "Error stop" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Unfolding" 2 "Folding" 1 "Unfold" 0 "Fold" ;
+SigName: CGW_SteeringWheelHeatSt
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_LumbarSupportHardButAjTip_P
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_LeaveCarPosCtrlResult_P
+Enum Val:  3 "Reserved" 2 "Failture" 1 "Success" 0 "Inactive" ;
+SigName: CGW_FrontWindowHeatingStatus
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: CGW_MirrorIntPivotOutFunInd_L
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_DriverPosCtrlResult_D
+Enum Val:  3 "Reserved" 2 "Failture" 1 "Success" 0 "Inactive" ;
+SigName: CGW_MirrorIntPivotOutFunInd_R
+Enum Val:  1 "On" 0 "Off" ;
+SigName: CGW_UnLockLightSiginalInd
+Enum Val:  3 "Light Siginal And AVAS" 2 "Light Siginal And Horn" 1 "Only Light Siginal" 0 "Off" ;
+SigName: MotionSt_SSM_LIN
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: WiperSpeed_LIN
+Enum Val:  7 "60 times/min" 6 "57 times/min" 5 "54 times/min" 4 "51 times/min" 3 "48 times/min" 2 "45 times/min" 1 "42 times/min" 0 "No wipe" ;
+SigName: Light_On_LIN
+Enum Val:  1 "On" 0 "Off" ;
+SigName: Twilight_On_LIN
+Enum Val:  1 "On" 0 "Off" ;
+SigName: RS_Error_LIN
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: LIN_Error_LIN
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: CGW_FLSeatComf_Resp
+Enum Val:  3 "Driving Fail" 2 "Person in Back Seat Fail" 1 "Success" 0 "Inactive" ;
+SigName: CGW_CarMode
+Enum Val:  3 "Reserved" 2 "Transport" 1 "Factory" 0 "Normal" ;
+SigName: CGW_SeatHeatSt_Passenger
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Level 3" 2 "Level 2" 1 "Level 1" 0 "Off" ;
+SigName: CGW_SeatVentSt_Driver
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Level 3" 2 "Level2" 1 "Level1" 0 "Off" ;
+SigName: ORM_R_PosMemoryCompleted_LIN
+Enum Val:  3 "Reserved" 2 "Falled position" 1 "Drive Position" 0 "Inactive" ;
+SigName: CGW_P_BlowMode_Fb
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Free wind" 3 "Avoid blowing" 2 "Blow towards a person" 1 "Sweep Wind" 0 "Inactive" ;
+SigName: CGW_D_R_OutletOpenCloseSt
+Enum Val:  1 "ON" 0 "OFF" ;
+SigName: CGW_P_R_OutletOpenCloseSt
+Enum Val:  1 "ON" 0 "OFF" ;
+SigName: ORM_L_PosWriteCompleted_LIN
+Enum Val:  3 "Reserved" 2 "Falled position" 1 "Drive Position" 0 "Inactive" ;
+SigName: HOD_HandOffDetected_LIN
+Enum Val:  3 "Invalid" 2 "Touch" 1 "Grip" 0 "Hands off" ;
+SigName: HOD_HODError_LIN
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: HOD_UnderVoltageError_LIN
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: HOD_MessageContentError_LIN
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: SystemSt_SSM_LIN
+Enum Val:  1 "Failure" 0 "Normal" ;
+SigName: CGW_ExitRemoteModeReason
+Enum Val:  15 "BCM Timeout" 14 "Press p Button 5S to IGOFF" 13 "CarUnlock" 12 "Collision occurred" 11 "Forced IG on/off by diagnosis" 10 "Car locked" 9 "One of the four doors and two covers is open" 8 "TBOX Remote Engine Start Timeout" 7 "TBOX Commands IG OFF" 6 "HV_Ready=off" 5 "Brake Or Clutch Pedal Stepped Down" 4 "BatteryPackSOC less than exit threshold" 3 "Hazard light on" 2 "EPB Released" 1 "Shifting gear to non-P" 0 "Inactive" ;
+SigName: CGW_RCF_IGON
+Enum Val:  3 "Reserved" 2 "IG ON failure" 1 "IG ON success" 0 "Inactive" ;
+SigName: CGW_RemoteIGOffFailureReason
+Enum Val:  3 "Reserved" 2 "BCM Timeout" 1 "Local On" 0 "Inactive" ;
+SigName: CGW_RC_LuggageDoorLock
+Enum Val:  3 "Reserved" 2 "Unlock" 1 "Lock" 0 "Inactive" ;
+SigName: CGW_Rhythmiclight_PWM2
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "75 Charge Gun Handshake Success light siginal" 2 "50 Pul out Charge Gun Light Siginal" 1 "25 Plug in Charger Gun Light Siginal" 0 "Inactive" ;
+SigName: Charger_CPStatus
+Enum Val:  3 "Prepare" 2 "Abnormal" 1 "Connected" 0 "Disconnect" ;
+SigName: Charger_ACSupply_Status
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Tip:No electricity,check the supply or cable" 0 "Normal" ;
+SigName: CurrentSensorFault
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: ShortCircuitFault
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: UnderVoltage
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: InverterOverTemp
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: MotorCurrentOverCurrent
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: CompressorStandby
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: CompressorWaitFault
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: CompressorFault
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: CruiseCancelSwitch
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: ResumeOIncreaseSpeedSwitch
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: DecreaseDistanceSwitch
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: DCDC_Status
+Enum Val:  3 "Critical Error" 2 "Normal Error" 1 "Working" 0 "Not Working" ;
+SigName: DCDC_LowVoltageError
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: DoorLockSt_FL
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Unlock" 0 "Lock" ;
+SigName: DoorSt_RL
+Enum Val:  1 "Open" 0 "Close" ;
+SigName: ElectricSuctionDoorFunInd_FL
+Enum Val:  1 "On" 0 "Off" ;
+SigName: DoorWindowWorkingSt_FL
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Anti Pinch" 3 "Block" 2 "Opening" 1 "Closing" 0 "Inactive" ;
+SigName: ElectricSuctionDoorLockFaultSt_RL
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: DoorLockFaultSt_RL
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: WindowProtectedSt_RL
+Enum Val:  1 "Protected" 0 "No Protected" ;
+SigName: DMS_TCUModeChangeCmd
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Sport" 2 "ECO" 1 "Comfort" 0 "Inactive" ;
+SigName: ShowCarmode
+Enum Val:  1 "ShowCarMode" 0 "NoShowCarMode" ;
+SigName: DMS_EPSModeChangeCmd
+Enum Val:  3 "Comfort" 2 "Sport" 1 "Light" 0 "Inactive" ;
+SigName: BrakePedalModeCmd
+Enum Val:  3 "Reserved" 2 "Sport" 1 "Comfort" 0 "Inactive" ;
+SigName: DMS_VehicleModeInfo
+Enum Val:  15 "Invalid value" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "SportPlus" 9 "Mud Ruts" 8 "Sand" 7 "EV" 6 "Individual" 5 "Off road" 4 "Snow" 3 "Sport" 2 "Comfort" 1 "ECO" 0 "Auto" ;
+SigName: DMS_ErrorStatus
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: DMS_ModeChangeInProcess
+Enum Val:  1 "In process" 0 "Not in process" ;
+SigName: DMS_TargetVehicleMode
+Enum Val:  15 "Invalid value" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "SportPlus" 9 "Mud Ruts" 8 "Sand" 7 "EV" 6 "Individual" 5 "Off road" 4 "Snow" 3 "Sport" 2 "Comfort" 1 "ECO" 0 "Auto" ;
+SigName: DMSndividualMode_EPS
+Enum Val:  3 "Reserved" 2 "Comfort" 1 "Sport" 0 "Auto" ;
+SigName: DMS_HCUIndividualMode_SlipEnerRec
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Stronger" 3 "Strong" 2 "Medium" 1 "Mild" 0 "Mildest" ;
+SigName: DMS_HCUIndividualModeChangeCmd_SlipEnerRec
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Stronger" 4 "Strong" 3 "Medium" 2 "Mild" 1 "Mildest" 0 "Inactive" ;
+SigName: PetMode
+Enum Val:  1 "PetMode" 0 "No PetMode" ;
+SigName: WashCarMode
+Enum Val:  1 "WashCarMode" 0 "No WashCarMode" ;
+SigName: IntelligentSceneMode
+Enum Val:  1 "IntelligentSceneMode" 0 "No IntelligentSceneMode" ;
+SigName: EngineISSSwitch
+Enum Val:  1 "On" 0 "Off" ;
+SigName: OneClickComfortEnjoy_Hard_D
+Enum Val:  3 "Reserved" 2 "Short Press" 1 "Long Press" 0 "Inactive" ;
+SigName: ErrorWarning_DSCU
+Enum Val:  1 "Warning" 0 "No Warning" ;
+SigName: DSCUPositionSt
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Customize position" 3 "Welcome position" 2 "Rest position" 1 "Driver position" 0 "Inactive" ;
+SigName: DriverPosTrigConditionSt
+Enum Val:  1 "Step on the brake pedal" 0 "Close Door" ;
+SigName: DSCUMovementSt
+Enum Val:  3 "Reserved" 2 "Auto Moving" 1 "Manual Moving" 0 "Stop" ;
+SigName: DSCUPosSelectedSt
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Customize position" 3 "Welcome position" 2 "Rest position" 1 "Driver position" 0 "Inactive" ;
+SigName: EEM_DCDCLVOutputRequest
+Enum Val:  1 "Request" 0 "No Request" ;
+SigName: EEM_DCDCModeControl
+Enum Val:  3 "Output Power mode" 2 "Output Current Mode" 1 "Output Voltage Mode" 0 "No output" ;
+SigName: EGSM_ParkButton
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: EGSM_LeverPositionSwErrorSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: EGSM_ErrorStatus
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: FuelCutoffSt
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: MILInfo
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: DrivingCycle
+Enum Val:  1 "Achieved" 0 "Not Achieved" ;
+SigName: PFCCFlag
+Enum Val:  1 "Achieved" 0 "Not achieved" ;
+SigName: EPB_Switch
+Enum Val:  3 "ERROR" 2 "Reserved" 1 "Up" 0 "No Press" ;
+SigName: SRU_Active
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: ErrorSt_EPB_1
+Enum Val:  3 "Reserved" 2 "Test mode" 1 "Error" 0 "No error" ;
+SigName: BrakeLightCtrlCmd_EPB_1
+Enum Val:  1 "Illuminate" 0 "Not illuminate" ;
+SigName: EPB_TipInformation
+Enum Val:  15 "Invalid Value" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Press brake pedal" 4 "Open park brake by switch" 3 "Fasten seatbelt" 2 "Clampforce not enough" 1 "Gradient too high" 0 "No tip" ;
+SigName: ActAssistTorqueSign_LateralCtrl
+Enum Val:  1 "Right (Negative)" 0 "Left (Positive)" ;
+SigName: EPS_WorkingMode
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "Comfort" 1 "Sport" 0 "Light" ;
+SigName: MinAllowTorqueSign_LateralCtrl
+Enum Val:  1 "Right (Negative)" 0 "Left (Positive)" ;
+SigName: SteeringWheelSpeedSign
+Enum Val:  1 "Right" 0 "Left" ;
+SigName: HandSteeringTorqueSign
+Enum Val:  1 "Right (Negative)" 0 "Left (Positive)" ;
+SigName: EPS_SteeringCtrlStatus
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "FailureDetected" 4 "Not configured(reserved)" 3 "Permanently fail(reserved)" 2 "Active" 1 "Available for control" 0 "Not Available" ;
+SigName: EPS_APARequestFeedback
+Enum Val:  1 "Enable" 0 "Disable" ;
+SigName: DrivingDirection
+Enum Val:  3 "Invalid/Undefined" 2 "Backward" 1 "Forward" 0 "Stop" ;
+SigName: WheelCyBrakeForce
+Enum Val:  1 "Exist" 0 "No Exist" ;
+SigName: TorqueIncreaseSt_MSR
+Enum Val:  1 "Request" 0 "No Request" ;
+SigName: IBC_SimulatorPressureSt
+Enum Val:  1 "Valid" 0 "Invalid" ;
+SigName: IBC_PlungerPressureSt
+Enum Val:  1 "Valid" 0 "Invalid" ;
+SigName: BrakeFluidWarning
+Enum Val:  3 "Reserved" 2 "BrakeFluid_Electric_error" 1 "BrakeFluid_Empty" 0 "BrakeFluid_Normal" ;
+SigName: TwoFootBrakeSt
+Enum Val:  1 "Two foot brake occur" 0 "Normal" ;
+SigName: WheelSpeedDirection_FL
+Enum Val:  3 "Invalid Value" 2 "Backward" 1 "Forward" 0 "Stop" ;
+SigName: WheelSpeedDirection_RL
+Enum Val:  3 "Invalid Value" 2 "Backward" 1 "Forward" 0 "Stop" ;
+SigName: WorkingSt_ESP
+Enum Val:  1 "On" 0 "Off" ;
+SigName: Intervention_ESP
+Enum Val:  1 "Intervention" 0 "No Intervention" ;
+SigName: Intervention_ABS
+Enum Val:  1 "Intervention" 0 "No Intervention" ;
+SigName: Intervention_TCS
+Enum Val:  1 "Intervention" 0 "No Intervention" ;
+SigName: AvailableSt_CDP
+Enum Val:  1 "Available" 0 "Not Available" ;
+SigName: AvailableSt_HHC
+Enum Val:  1 "Available" 0 "Not Available" ;
+SigName: ErrorSt_AVH
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: AvailableSt_CDDS
+Enum Val:  1 "Available" 0 "Not Available" ;
+SigName: AvailableSt_AEB
+Enum Val:  1 "Available" 0 "Not Available" ;
+SigName: AvailableSt_ABP
+Enum Val:  1 "Available" 0 "Not Available" ;
+SigName: AvailableSt_AWB
+Enum Val:  1 "Available" 0 "Not Available" ;
+SigName: AvailableSt_HBA
+Enum Val:  1 "Available" 0 "Not Available" ;
+SigName: Intervention_EmergencyBrake
+Enum Val:  1 "Intervention" 0 "No intervention" ;
+SigName: BrakeLightCtrlCmd
+Enum Val:  1 "Illuminate" 0 "Not illuminate" ;
+SigName: RoughRoadLevel
+Enum Val:  7 "Invalid Value" 6 "level 6" 5 "level 5" 4 "level 4" 3 "level 3" 2 "level 2" 1 "level 1" 0 "Inactive" ;
+SigName: BrakePedalModeSt
+Enum Val:  3 "Reserved" 2 "Sport" 1 "Comfort" 0 "Reserved" ;
+SigName: TargetGearRequest_TCH
+Enum Val:  7 "Invalid" 6 "Reserved" 5 "Reserved" 4 "Target gear D" 3 "Target gear N" 2 "Target gear R" 1 "Target gear P" 0 "No Request" ;
+SigName: APA_LCSt
+Enum Val:  7 "Invalid" 6 "Reserved" 5 "Reserved" 4 "Active_AutomaticPark" 3 "Reserved" 2 "Reserved" 1 "Standby" 0 "Off" ;
+SigName: APA_LC_available
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "AutomaticPark" 4 "Reserved" 3 "Reserved" 2 "Reserved" 1 "Reserved" 0 "Not available" ;
+SigName: YRSSt
+Enum Val:  1 "Not Calibrated" 0 "Calibrated" ;
+SigName: ESP_TPMSWarningLamp
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: ProhibitCaliSt
+Enum Val:  3 "Prohibit 3(System Error)" 2 "Prohibit 2(VehicleSpeed>0Km/h)" 1 "Prohibit 1(Tire status is changing)" 0 "Not Prohibit" ;
+SigName: ESP_PressureStatus_FL
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Warning" 0 "Normal" ;
+SigName: ESP_PressureStatus_RL
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Warning" 0 "Normal" ;
+SigName: CalibrationSt_FRadar1
+Enum Val:  3 "Deviation" 2 "Calibrated fail" 1 "Calibrated success" 0 "Not Calibrated" ;
+SigName: FRBliSts
+Enum Val:  1 "Blind" 0 "No Blind" ;
+SigName: GPS_LongitudeStatus
+Enum Val:  3 "Invalid value" 2 "Reserved" 1 "West" 0 "East" ;
+SigName: EncryptionResult_GW_IVI
+Enum Val:  7 "Invalid value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "Unsuccessful identification" 1 "Successful identification" 0 "Default value" ;
+SigName: EncryptionResult_GW_ADC
+Enum Val:  7 "Invalid value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "Unsuccessful identification" 1 "Successful identification" 0 "Default value" ;
+SigName: HCU_StatusTMTorqueRequestToMCU1
+Enum Val:  3 "Reserved" 2 "Speed Request" 1 "Torque Request" 0 "No Request" ;
+SigName: HCU_RapidDischargeCmdToMCU1
+Enum Val:  1 "Allow" 0 "Not Allow" ;
+SigName: BatteryConfigFault
+Enum Val:  1 "Fault" 0 "No Fault" ;
+SigName: HCU_InjectRequest
+Enum Val:  1 "Request" 0 "No Request" ;
+SigName: HCU_LeverReq
+Enum Val:  7 "Invalid Value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "D" 2 "N" 1 "R" 0 "P" ;
+SigName: HCU_KickdownReq
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: HCU_BrakePedalSt
+Enum Val:  3 "Error" 2 "Reserved" 1 "Actuated" 0 "Not Actuated" ;
+SigName: RemoteConditionACOn
+Enum Val:  3 "Reserved" 2 "Off" 1 "On" 0 "No Request" ;
+SigName: WorkingMode
+Enum Val:  7 "Invalid value" 6 "Reserved" 5 "Singlepedal" 4 "Snow" 3 "Sport" 2 "Comfort" 1 "ECO" 0 "Inactive" ;
+SigName: HCU_EVReady
+Enum Val:  3 "Reserved" 2 "Enable running(always on)" 1 "Preparing" 0 "Not useable(always off)" ;
+SigName: HCU_FrontWheelActTorqueSt
+Enum Val:  1 "Failure" 0 "No failure" ;
+SigName: HCU_FrWheelMaxBrakeRegTorqueSt
+Enum Val:  1 "Failure" 0 "No failure" ;
+SigName: TargetGear
+Enum Val:  15 "Invalid Value" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "D" 2 "N" 1 "R" 0 "P" ;
+SigName: BCMV1PosRes
+Enum Val:  255 "Reserved" 254 "Reserved" 253 "Reserved" 252 "Reserved" 251 "Reserved" 250 "Reserved" 249 "Reserved" 248 "Reserved" 247 "Reserved" 246 "Reserved" 245 "Reserved" 244 "Reserved" 243 "Reserved" 242 "Reserved" 241 "Reserved" 240 "Reserved" 239 "Reserved" 238 "Reserved" 237 "Reserved" 236 "Reserved" 235 "Reserved" 234 "Reserved" 233 "Reserved" 232 "Reserved" 231 "Reserved" 230 "Reserved" 229 "Reserved" 228 "Reserved" 227 "Reserved" 226 "Reserved" 225 "Reserved" 224 "Reserved" 223 "Reserved" 222 "Reserved" 221 "Reserved" 220 "Reserved" 219 "Reserved" 218 "Reserved" 217 "Reserved" 216 "Reserved" 215 "Reserved" 214 "Reserved" 213 "Reserved" 212 "Reserved" 211 "Reserved" 210 "Reserved" 209 "Reserved" 208 "Reserved" 207 "Reserved" 206 "Reserved" 205 "Reserved" 204 "Reserved" 203 "Reserved" 202 "Reserved" 201 "Reserved" 200 "Reserved" 199 "Reserved" 198 "Reserved" 197 "Reserved" 196 "Reserved" 195 "Reserved" 194 "Reserved" 193 "Reserved" 192 "Reserved" 191 "Reserved" 190 "Reserved" 189 "Reserved" 188 "Reserved" 187 "Reserved" 186 "Reserved" 185 "Reserved" 184 "Reserved" 183 "Reserved" 182 "Reserved" 181 "Reserved" 180 "Reserved" 179 "Reserved" 178 "Reserved" 177 "Reserved" 176 "Reserved" 175 "Reserved" 174 "Reserved" 173 "Reserved" 172 "Reserved" 171 "Reserved" 170 "Reserved" 169 "Reserved" 168 "Reserved" 167 "Reserved" 166 "Reserved" 165 "Reserved" 164 "Reserved" 163 "Reserved" 162 "Reserved" 161 "Reserved" 160 "Reserved" 159 "Reserved" 158 "Reserved" 157 "Reserved" 156 "Reserved" 155 "Reserved" 154 "Reserved" 153 "Reserved" 152 "Reserved" 151 "Reserved" 150 "Reserved" 149 "Reserved" 148 "Reserved" 147 "Reserved" 146 "Reserved" 145 "Reserved" 144 "Reserved" 143 "Reserved" 142 "Reserved" 141 "Reserved" 140 "Reserved" 139 "Reserved" 138 "Reserved" 137 "Reserved" 136 "Reserved" 135 "Reserved" 134 "Reserved" 133 "Reserved" 132 "Reserved" 131 "Reserved" 130 "Reserved" 129 "Reserved" 128 "Reserved" 127 "Reserved" 126 "Reserved" 125 "Reserved" 124 "Reserved" 123 "Reserved" 122 "Reserved" 121 "Reserved" 120 "Reserved" 119 "Reserved" 118 "Reserved" 117 "Reserved" 116 "Reserved" 115 "Reserved" 114 "Reserved" 113 "Reserved" 112 "Reserved" 111 "Reserved" 110 "Reserved" 109 "Reserved" 108 "Reserved" 107 "Reserved" 106 "Reserved" 105 "Reserved" 104 "Reserved" 103 "Reserved" 102 "Reserved" 101 "Reserved" 100 "Reserved" 99 "Reserved" 98 "Reserved" 97 "Reserved" 96 "Reserved" 95 "Reserved" 94 "Reserved" 93 "Reserved" 92 "Reserved" 91 "Reserved" 90 "Reserved" 89 "Reserved" 88 "Reserved" 87 "Reserved" 86 "Reserved" 85 "Reserved" 84 "Reserved" 83 "Reserved" 82 "Reserved" 81 "Reserved" 80 "Reserved" 79 "Reserved" 78 "Reserved" 77 "Reserved" 76 "Reserved" 75 "Reserved" 74 "Reserved" 73 "Reserved" 72 "Reserved" 71 "Reserved" 70 "Reserved" 69 "Reserved" 68 "Reserved" 67 "Reserved" 66 "Reserved" 65 "Reserved" 64 "Reserved" 63 "Reserved" 62 "Reserved" 61 "Reserved" 60 "Reserved" 59 "Reserved" 58 "Reserved" 57 "Reserved" 56 "Reserved" 55 "Reserved" 54 "Reserved" 53 "Reserved" 52 "Reserved" 51 "Reserved" 50 "Reserved" 49 "Reserved" 48 "Reserved" 47 "Reserved" 46 "Reserved" 45 "Reserved" 44 "Reserved" 43 "Reserved" 42 "Reserved" 41 "Reserved" 40 "Reserved" 39 "Reserved" 38 "Reserved" 37 "Reserved" 36 "Reserved" 35 "Reserved" 34 "Reserved" 33 "Reserved" 32 "Reserved" 31 "Reserved" 30 "Reserved" 29 "Reserved" 28 "Reserved" 27 "Reserved" 26 "Reserved" 25 "Reserved" 24 "Reserved" 23 "Reserved" 22 "Reserved" 21 "Reserved" 20 "Reserved" 19 "Reserved" 18 "Reserved" 17 "Reserved" 16 "Reserved" 15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Mode8" 6 "Mode7" 5 "Mode6" 4 "Mode5" 3 "Mode4" 2 "Mode3" 1 "Mode2" 0 "Mode1" ;
+SigName: CruiseControlSt
+Enum Val:  3 "Error" 2 "Active" 1 "Stand By" 0 "Inactive" ;
+SigName: LeverIntervention_ACM
+Enum Val:  1 "intervention" 0 "No intervention" ;
+SigName: RemoteConditionACOn_Tips
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "in DC charging£¨reserved£©" 4 "in AC charging energy losing£¨reserved£©" 3 "can not in hv ready" 2 "in AC/DC heating status" 1 "SOC is too low" 0 "Inactive" ;
+SigName: ChargerStatus
+Enum Val:  15 "Charge Fault" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Charge keepwarm" 9 "Charge heating" 8 "AC discharge" 7 "Tip:Connect the charger" 6 "Charge Timing" 5 "Charge finish" 4 "Charge suspend" 3 "AC charging" 2 "DC charging" 1 "Charge Preparing" 0 "Idle" ;
+SigName: HCU_Status
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Error" 0 "No error" ;
+SigName: extremeEnergySavingSt
+Enum Val:  1 "ON" 0 "OFF" ;
+SigName: HCU_PreheatOrCoolRequest
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "pre-cooling Request" 1 "pre-heating Request" 0 "idle" ;
+SigName: HCU_HybridMode
+Enum Val:  3 "UPE" 2 "Save" 1 "EV" 0 "Auto" ;
+SigName: HCU_EngyRecovAvailableSt
+Enum Val:  1 "Energy Recovery Grade" 0 "No Energy Recovery Grade" ;
+SigName: BatteryPackCoolRequest
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Request" 0 "No Request" ;
+SigName: HCU_PowerSystemFaultWarning
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "HCU system critical fault" 8 "HCU system general fault" 7 "HCU system slight fault" 6 "BMS system critical fault" 5 "BMS system general fault" 4 "BMS system slight fault" 3 "MCU system critical fault" 2 "MCU system general fault" 1 "MCU system slight fault" 0 "No fault" ;
+SigName: HCU_EVReadyOperateTip
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Please pull up the charger to get EV ready" 0 "No tip" ;
+SigName: TMErrorStatus
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: NoReachLimitContinueChargeSt
+Enum Val:  1 "On" 0 "Off" ;
+SigName: BatteryPackTemperatureWarning
+Enum Val:  1 "Warning" 0 "No warning" ;
+SigName: DrivePowerLimitWarning
+Enum Val:  1 "Warning" 0 "No Warning" ;
+SigName: HCU_PTC1HeatRequest
+Enum Val:  1 "On" 0 "Off" ;
+SigName: HU_CreepingSwitchState
+Enum Val:  1 "On" 0 "Off" ;
+SigName: EnergyFlowEngineToWheel
+Enum Val:  1 "Engine Drive Wheel Directly" 0 "Engine Disconnected" ;
+SigName: EnergyFlowTm1ToBattery
+Enum Val:  3 "Reserve" 2 "Tm1 Drive" 1 "Tm1 Recup" 0 "No Drive No Recup" ;
+SigName: FCWFunctionReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: AEBFunctionReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: LDWSensitivitySet
+Enum Val:  3 "High" 2 "Normal" 1 "Low" 0 "Inactive" ;
+SigName: HDCFunctionReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: LCWFunctionReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: RCWFunctionReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: InsideLightEnableReq
+Enum Val:  3 "Reserved" 2 "Enable" 1 "Disable" 0 "Inactive" ;
+SigName: DOWSpeechSoundsFunctionReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: ESCFunctionReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: DoorswitchinsidelightSet
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: PLGFunctionReq
+Enum Val:  3 "Pause" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: LeaveCarLockFunSet
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: LeaveCarItemRemindSet
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: AutoDefogSet
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: VentilationFuncByRMKeySet
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: AVSFunctionReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: TiredSensitivitySet
+Enum Val:  3 "High" 2 "Normal" 1 "Low" 0 "Inactive" ;
+SigName: LeftMirrorPivotOutPosConfirm
+Enum Val:  1 "On" 0 "Off" ;
+SigName: RightMirrorPivotOutPosConfirm
+Enum Val:  1 "On" 0 "Off" ;
+SigName: RearBeltWarningFunctionSet
+Enum Val:  3 "Reserved" 2 "Off" 1 "On" 0 "No request" ;
+SigName: ControlVehicleKeyIDSet
+Enum Val:  7 "Key7" 6 "Key6" 5 "Key5" 4 "Key4" 3 "Key3" 2 "Key2" 1 "Key1" 0 "Inactive" ;
+SigName: HU_EngineParkingChargeReq
+Enum Val:  3 "Enhance" 2 "Standard" 1 "Off" 0 "Inactive" ;
+SigName: CenterLockSwitchReq
+Enum Val:  3 "Reserved" 2 "Lock" 1 "Unlock" 0 "Inactive" ;
+SigName: ACPowerReq
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: ACDefFunctionReq
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: ACSYNCFunctionReq
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: RearWshldHeatSwitchReq
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: ACIntPurFuncReq
+Enum Val:  3 "Reserved" 2 "ON" 1 "Off" 0 "Inactive" ;
+SigName: ExtremeHotReq
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: BlowModeSwitchReq
+Enum Val:  7 "Invalid value" 6 "Reserved" 5 "Def" 4 "Foot/Def" 3 "Foot" 2 "B/L" 1 "Face" 0 "Inactive" ;
+SigName: ClockDisplayFormatSet
+Enum Val:  3 "Reserved" 2 "Clock displays 12 hours" 1 "Clock displays 24 hours" 0 "No request" ;
+SigName: Li8LevelAdjCmd_HU
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Level4" 4 "Level3" 3 "Level2" 2 "Level1" 1 "Level0" 0 "Inactive" ;
+SigName: NextICMode
+Enum Val:  1 "On" 0 "Off" ;
+SigName: PowerSt_HU
+Enum Val:  1 "On" 0 "Off" ;
+SigName: LuggageAutoUnlockFunSet
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: ComfortParkFuncReq
+Enum Val:  3 "Reserved" 2 "ON" 1 "Off" 0 "Inactive" ;
+SigName: EasyInOutFunSet_DSCU
+Enum Val:  3 "Reserved" 2 "ON" 1 "Off" 0 "Inactive" ;
+SigName: UnlockLightSignalSet
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Light Signal And AVAS" 3 "Light Signal And Hom" 2 "Only Light Signal" 1 "Off" 0 "Inactive" ;
+SigName: RetrieveUserConfigCmd1
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: SDWFunctionReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: SACCFunSet
+Enum Val:  3 "Reserved" 2 "ON" 1 "Off" 0 "Inactive" ;
+SigName: PSCFunctionReq
+Enum Val:  3 "Reserved" 2 "cPSC" 1 "pPSC" 0 "No request" ;
+SigName: APASwitchSt
+Enum Val:  1 "On" 0 "Off" ;
+SigName: HWAFunctionReq
+Enum Val:  3 "Reserved" 2 "ON" 1 "Off" 0 "Inactive" ;
+SigName: ASLFunctionReq
+Enum Val:  3 "Reserved" 2 "ON" 1 "Off" 0 "Inactive" ;
+SigName: FCTAFunctionReq
+Enum Val:  3 "Reserved" 2 "ON" 1 "Off" 0 "Inactive" ;
+SigName: AtmLightFunctionReq_HU
+Enum Val:  1 "On" 0 "Off" ;
+SigName: AtmLightIndividualSet
+Enum Val:  3 "Reserved" 2 "ON" 1 "OFF" 0 "inactive" ;
+SigName: FogLight_RearFunctionReq
+Enum Val:  3 "Reserved" 2 "ON" 1 "OFF" 0 "inactive" ;
+SigName: ExteriorLightSwitchReq
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Auto" 3 "Low beam" 2 "Position light" 1 "Off" 0 "Inactive" ;
+SigName: ExteriorLightOffReq
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: AtmLightFrontStripReq
+Enum Val:  3 "Reserved" 2 "ON" 1 "OFF" 0 "inactive" ;
+SigName: EasyInOutFunSet_PSCU
+Enum Val:  3 "Reserved" 2 "ON" 1 "Off" 0 "Inactive" ;
+SigName: OMS_SeatOccupySt_RL
+Enum Val:  3 "Reserved" 2 "Children Occupied" 1 "Adult Occupied" 0 "No Occupied" ;
+SigName: OMS_SeatOccupySt_RR
+Enum Val:  3 "Reserved" 2 "Children Occupied" 1 "Adult Occupied" 0 "No Occupied" ;
+SigName: HU_StealthLightReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: WorkingSt_OMS
+Enum Val:  1 "On" 0 "Off" ;
+SigName: ChargeAVASSet
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: OMS_ErrorStatus
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: OMS_SeatBeltWarning_Passenger
+Enum Val:  3 "Red Flash(2HZ)" 2 "Red Flash(1HZ)" 1 "Red On" 0 "Gray On" ;
+SigName: OMS_SeatBeltWarning_RM
+Enum Val:  3 "Red Flash(2HZ)" 2 "Red Flash(1HZ)" 1 "Red On" 0 "Gray On" ;
+SigName: OMS_ItemLeft
+Enum Val:  1 "Left" 0 "Inactive" ;
+SigName: ChildSafeLockCmd_L_Door
+Enum Val:  3 "Reserved" 2 "Lock" 1 "Unlock" 0 "Inactive" ;
+SigName: ChildSafeLockFunSet_L_Win
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: IncognitoMode
+Enum Val:  1 "On" 0 "Off" ;
+SigName: WarningCmd_Smoking
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: DSM_MovementCmd
+Enum Val:  7 "Reserved" 6 "Shake head" 5 "Nod" 4 "Victory" 3 "Fist" 2 "Wave" 1 "Be quiet" 0 "Inactive" ;
+SigName: ErrorSt_DSM
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: HU_HCUIndividualModeSet_Accel
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Sport" 2 "Auto" 1 "ECO" 0 "Inactive" ;
+SigName: RemainingDriveDistanceSet
+Enum Val:  3 "Reserved" 2 "Dynamic" 1 "Standard" 0 "Inactive" ;
+SigName: NoReachLimitContinueChargeSet
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: ACChargingPortUnlockRequest_HU
+Enum Val:  1 "Unlock" 0 "Inactive" ;
+SigName: HU_EngyRecovGradeCmd
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Off" 3 "Heavy" 2 "Middle" 1 "Light" 0 "Inactive" ;
+SigName: HU_AirbagReq_Passenger
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: HU_HybridModeSet
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "UPE" 3 "Save" 2 "EV" 1 "Auto" 0 "Inactive" ;
+SigName: HU_NoiseSimulationFuncReq
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: InstrumentLightSet
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: NavChargestationSwitch
+Enum Val:  1 "On" 0 "OFF" ;
+SigName: NavSpeedLimitStatus
+Enum Val:  3 "Plural" 2 "No limit" 1 "Exists" 0 "Unkown" ;
+SigName: LanguageSet
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Portuguese" 7 "Spanish" 6 "Russian" 5 "Arabic" 4 "French" 3 "English" 2 "Traditional Chinese" 1 "Simplified Chinese" 0 "Inactive" ;
+SigName: ORMPositionWriteSet
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Passenger Falling Position" 3 "Passenger Drive Position" 2 "Driver Falling Position" 1 "Driver Drive Position" 0 "Inactive" ;
+SigName: AVSSt
+Enum Val:  1 "On" 0 "OFF" ;
+SigName: AVSViewMode
+Enum Val:  15 "Invalid value" 14 "Calibration Mode" 13 "Factoty Mode" 12 "Reserved" 11 "Screen Dragged 3D View" 10 "Rear Rim view" 9 "Front Rim view" 8 "Reserved" 7 "Rear Wide View" 6 "Front Wide View" 5 "Top View and Right View" 4 "Top View and Left View" 3 "Top View and Rear View" 2 "Top View and Front View" 1 "All Top View" 0 "None" ;
+SigName: AVSErrorSt
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: AVSCameraErrorSt_Rear
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: AVSCameraErrorSt_Right
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: MODSt_AVS
+Enum Val:  1 "On" 0 "Off" ;
+SigName: MODWarning_Rear
+Enum Val:  1 "Warning" 0 "No warning" ;
+SigName: SwitchScreenRequest_AVS
+Enum Val:  3 "Reserved" 2 "AVS Exit Request" 1 "AVS Enter Request" 0 "Inactive" ;
+SigName: AVSCameraBlockageSt_Rear
+Enum Val:  1 "Blockage" 0 "No Blockage" ;
+SigName: AVSCameraBlockageSt_Right
+Enum Val:  1 "Blockage" 0 "No Blockage" ;
+SigName: FoundSlotBuzzerTip
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: AVS_PDWarning_Rear
+Enum Val:  1 "Warning" 0 "No Warning" ;
+SigName: OutsideRearMirrorPosReq
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Right" 3 "Left" 2 "Down" 1 "Up" 0 "Inactive" ;
+SigName: HU_FLseatHeatLevelSet
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Level 3" 3 "Level 2" 2 "Level 1" 1 "Off" 0 "Inactive" ;
+SigName: HU_FRseatHeatLevelSet
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Level 3" 3 "Level 2" 2 "Level 1" 1 "Off" 0 "Inactive" ;
+SigName: HU_FLseatVentLevelSet
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Level 3" 3 "Level 2" 2 "Level 1" 1 "Off" 0 "Inactive" ;
+SigName: BlueToothPhoneSt
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: AntiTheftTrigger
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: OutsideRearMirrorFoldReq
+Enum Val:  3 "Reserved" 2 "Unfold" 1 "Fold" 0 "Inactive" ;
+SigName: DriveDistanceReset
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: DaytimeRunningLi8FuncReq
+Enum Val:  1 "Disable" 0 "Enable" ;
+SigName: FRSeatSmartHeatSet
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: FRSeatUserDefinePosMemorizeSet
+Enum Val:  1 "Memorize" 0 "Inacrive" ;
+SigName: HU_RRseatHeatLevelSet
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Level 3" 3 "Level 2" 2 "Level 1" 1 "Off" 0 "Inactive" ;
+SigName: HU_RLseatVentLevelSet
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Level 3" 3 "Level 2" 2 "Level 1" 1 "Off" 0 "Inactive" ;
+SigName: PSCUCountIDSelect
+Enum Val:  3 "Count 3" 2 "Count 2" 1 "Count 1" 0 "Inactive" ;
+SigName: ElectricSuctionDoorFunSet_RL
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: ElectricSuctionDoorFunSet_RR
+Enum Val:  3 "Reserved" 2 "On" 1 "Off" 0 "Inactive" ;
+SigName: DriverSeatLumbarDownReq
+Enum Val:  1 "Press" 0 "No press" ;
+SigName: DriverSeatLumbarBackwardReq
+Enum Val:  1 "Press" 0 "No press" ;
+SigName: PassengerSeatLumbarDownReq
+Enum Val:  1 "Press" 0 "No press" ;
+SigName: PassengerSeatLumbarBackwardReq
+Enum Val:  1 "Press" 0 "No press" ;
+SigName: DSCUMemorizePosSet
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Customize position" 3 "Welcome position" 2 "Rest position" 1 "Driver position" 0 "Inactive" ;
+SigName: DriverPosTriggerConditionSet
+Enum Val:  3 "Reserved" 2 "Step on the brake pedal" 1 "Close Door" 0 "Inactive" ;
+SigName: PSCUPositionReq
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Customize position" 3 "Welcome position" 2 "Rest position" 1 "Normal position" 0 "Inactive" ;
+SigName: Passenger_BlowMode_Req
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Free wind" 3 "Avoid blowing" 2 "Blow towards a person" 1 "Sweep Wind" 0 "Inactive" ;
+SigName: Driver_R_OutletOpenCloseReq
+Enum Val:  3 "Reserved" 2 "Close" 1 "Open" 0 "Inactive" ;
+SigName: Passenger_R_OutletOpenCloseReq
+Enum Val:  3 "Reserved" 2 "Close" 1 "Open" 0 "Inactive" ;
+SigName: FuelValue_ShortGrould_ErrorSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: FuelValue_OverRange_ErrorSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: FuelLevel
+Enum Val:  15 "Segment P(Full)" 14 "Segment O" 13 "Segment N" 12 "Segment M" 11 "Segment L" 10 "Segment K" 9 "Segment J" 8 "Segment I" 7 "Segment H" 6 "Segment G" 5 "Segment F" 4 "Segment E" 3 "Segment D" 2 "Segment C" 1 "Segment B" 0 "Segment A(Empty)" ;
+SigName: System_ErrorSt
+Enum Val:  1 "Error" 0 "No Error" ;
+SigName: ClockSynSt
+Enum Val:  1 "Syc Off" 0 "Syc On" ;
+SigName: HandParkingBrakeSt
+Enum Val:  3 "Error" 2 "Reserved" 1 "Brake Tightened" 0 "Brake Released" ;
+SigName: MaintainceIndication
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: EngineOilPressure
+Enum Val:  1 "Not Enough" 0 "Enough" ;
+SigName: LeaveCarItemRemindInd
+Enum Val:  1 "On" 0 "Off" ;
+SigName: RearBeltWarningFunctionSt
+Enum Val:  3 "Reserved" 2 "Off" 1 "On" 0 "No request" ;
+SigName: SubscribeTimingCharSet1_IC
+Enum Val:  1 "On" 0 "Off" ;
+SigName: SoundSwitchReq_IC
+Enum Val:  15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Power batttery thermal runaway" 6 "FCW" 5 "ISA tip" 4 "Pop-up warning" 3 "Belt unbuckled 1Hz/open door warning" 2 "Belt unbuckled 2Hz" 1 "Tick/Tock" 0 "Inactive" ;
+SigName: IdentifyReq_IVI_GW
+Enum Val:  1 "Request Identify" 0 "No Request" ;
+SigName: ErrorSt_LCDA
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: WarningCmd_LCDA_Right
+Enum Val:  3 "Reserved" 2 "Warning level 2" 1 "Warning level 1" 0 "Inactive" ;
+SigName: RCW_st
+Enum Val:  1 "on" 0 "off" ;
+SigName: BuzzerCmd_RCTA_Left
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: BuzzerCmd_RCTA_Right
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: WarningCmd_DOW_Left
+Enum Val:  3 "Reserved" 2 "Warning level 2" 1 "Warning level 1" 0 "Inactive" ;
+SigName: DOW_St
+Enum Val:  1 "on" 0 "off" ;
+SigName: BuzzerCmd_DOW_FR
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: BuzzerCmd_DOW_RR
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: BuzzerSpeechSoundsCmd_DOW_FR
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: BuzzerSpeechSoundsCmd_DOW_RR
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: LCDABliSts
+Enum Val:  1 "Blind" 0 "No Blind" ;
+SigName: LCDASBliSts_LCDA
+Enum Val:  1 "Blind" 0 "No Blind" ;
+SigName: LCW_BSD_St
+Enum Val:  1 "on" 0 "off" ;
+SigName: BuzzerCmd_RCTB_Left
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: BuzzerCmd_RCTB_Right
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: MCU1_TMStatus
+Enum Val:  7 "LVShutDown" 6 "HVPwrDown" 5 "Reserved" 4 "Speed Control£¨reserved£©" 3 "Torque Control" 2 "Standby(High Speed 3-Phase_ON)" 1 "Standby(Low Speed PWM_OFF)" 0 "Init" ;
+SigName: MCU1_RapidDischargeAllow
+Enum Val:  1 "Enable" 0 "Not Enable" ;
+SigName: MCU1_PWM_TM
+Enum Val:  3 "Reserved" 2 "PWMRun" 1 "Freewheel" 0 "ShortCircuit" ;
+SigName: ADC_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: AMP_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: BCM_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: BLE_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: BMS_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: CR_RL_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: CR_RR_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: DCDC_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: DSCU_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: EMS_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: EPB_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: GCU_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: GW_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: IdentificationSt_ADC
+Enum Val:  1 "Identification" 0 "Not Identification" ;
+SigName: IBC_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: IVI_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: MCU1_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: PLG_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: PSCU_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: SCS_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: VCU_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: WCM_StayAwakeReason
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "TimerNotExpired" 3 "Reserved" 2 "Reserved" 1 "LocalStayAwakeReason" 0 "Reserved" ;
+SigName: ErrorSt_PAS
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: SysSt_PSL
+Enum Val:  1 "On" 0 "Off" ;
+SigName: MinObjectRange
+Enum Val:  31 "Reserved" 30 "Reserved" 29 "Reserved" 28 "Reserved" 27 "Reserved" 26 "Reserved" 25 "Reserved" 24 "Reserved" 23 "Reserved" 22 "Rear andFront and Left and Right Range 1" 21 "Front and Left and Right Range 1" 20 "Front and Right Range 1" 19 "Left and Right Range 1" 18 "Front and Left Range 1" 17 "Rear and  Left and Right Range 1" 16 "Rear and Front and  Right Range 1" 15 "Rear and Front and Left  Range 1" 14 "Rear and  Right Range 1" 13 "Rear and Left Range 1" 12 "Rear and Front Range 1" 11 "Reserved" 10 "Right Range 2" 9 "Right Range 1" 8 "Front Range 2" 7 "Front Range 1" 6 "Reserved" 5 "Left Range 2" 4 "Left Range 1" 3 "Rear Range 3" 2 "Rear Range 2" 1 "Rear Range 1" 0 "No Object" ;
+SigName: ObjectRange_RRM
+Enum Val:  7 "Invalid Value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Range 3" 2 "Range 2" 1 "Range 1" 0 "No Object" ;
+SigName: ObjectRange_RL
+Enum Val:  7 "Invalid Value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Range 3" 2 "Range 2" 1 "Range 1" 0 "No Object" ;
+SigName: ObjectRange_RRS
+Enum Val:  7 "Invalid Value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Range 3" 2 "Range 2" 1 "Range 1" 0 "No Object" ;
+SigName: ObjectRange_RRD
+Enum Val:  7 "Invalid Value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Range 3" 2 "Range 2" 1 "Range 1" 0 "No Object" ;
+SigName: ObjectRange_FRM
+Enum Val:  7 "Invalid Value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Range 3" 2 "Range 2" 1 "Range 1" 0 "No Object" ;
+SigName: ObjectRange_FL
+Enum Val:  7 "Invalid Value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Range 3" 2 "Range 2" 1 "Range 1" 0 "No Object" ;
+SigName: ObjectRange_FRS
+Enum Val:  7 "Invalid Value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Range 3" 2 "Range 2" 1 "Range 1" 0 "No Object" ;
+SigName: ObjectRange_FRD
+Enum Val:  7 "Invalid Value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Range 3" 2 "Range 2" 1 "Range 1" 0 "No Object" ;
+SigName: ErrorSt_Radar_S2
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: ErrorSt_Radar_S4
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: ErrorSt_Radar_S6
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: ErrorSt_Radar_S8
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: ErrorSt_Radar_S10
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: ErrorSt_Radar_S12
+Enum Val:  1 "Error" 0 "No error" ;
+SigName: DoorLockSt_FR
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Unlock" 0 "Lock" ;
+SigName: DoorLockSt_RR
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Unlock" 0 "Lock" ;
+SigName: ElectricSuctionDoorFunInd_FR
+Enum Val:  1 "On" 0 "Off" ;
+SigName: DoorWindowWorkingSt_FR
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Anti Pinch" 3 "Block" 2 "Opening" 1 "Closing" 0 "Inactive" ;
+SigName: ElectricSuctionDoorLockFaultSt_RR
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: DoorLockFaultSt_RR
+Enum Val:  1 "Fault" 0 "No fault" ;
+SigName: WindowProtectedSt_RR
+Enum Val:  1 "Protected" 0 "No Protected" ;
+SigName: LuggageDoorLockCinchSt
+Enum Val:  3 "Reserved" 2 "Cinched" 1 "Cinching" 0 "Inactive" ;
+SigName: LuggageDoorPreviousMovement
+Enum Val:  3 "Reserved" 2 "Opening" 1 "Closing" 0 "Inactive" ;
+SigName: PLG_HazardRemind
+Enum Val:  7 "Reserved" 6 "User Operation Denied" 5 "User Operation Accepted" 4 "Memory position Success" 3 "Warning" 2 "Forced stop" 1 "Anti pinch reverse" 0 "Off" ;
+SigName: PLG_LatchForkboltSW
+Enum Val:  1 "On(HI)" 0 "Off(Low)" ;
+SigName: PLG_LatchDetentSW
+Enum Val:  1 "On(HI)" 0 "Off(Low)" ;
+SigName: EasyInOutFunInd_PSCU
+Enum Val:  1 "On" 0 "Off" ;
+SigName: PSCUMemorizePosInd
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Customize position" 3 "Welcome position" 2 "Reset position" 1 "Normal position" 0 "Inactive" ;
+SigName: PSCUMovementSt
+Enum Val:  3 "Reserved" 2 "Auto Moving" 1 "Manual Moving" 0 "Stop" ;
+SigName: PSCUPosSelectedSt
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "Customize position" 3 "Welcome position" 2 "Rest position" 1 "Normal position" 0 "Inactive" ;
+SigName: HighBeamSwitch
+Enum Val:  3 "Reserved" 2 "Push" 1 "Pull" 0 "Inactive" ;
+SigName: WiperSwitch_Front
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Interval or auto lever2" 4 "High Speed" 3 "Low Speed" 2 "Interval or auto lever1" 1 "Reserved" 0 "Off" ;
+SigName: WiperSwitch_Rear
+Enum Val:  3 "Wash" 2 "Low Speed" 1 "Interval" 0 "Off" ;
+SigName: VolumedownSwitch
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: NextSongSwitch
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: Custom_Key
+Enum Val:  1 "Pressed" 0 "Not pressed" ;
+SigName: OTAMode
+Enum Val:  1 "OTA Mode" 0 "Normal Mode" ;
+SigName: LowBatteryLevelAlarm
+Enum Val:  1 "Alarm" 0 "Normal" ;
+SigName: TBOX_Status
+Enum Val:  7 "Invalid value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Reserved" 2 "T-BOX error" 1 "No Error" 0 "Initial process" ;
+SigName: TBOX_BatteryHeatReq_Remote
+Enum Val:  1 "Active" 0 "Inactive" ;
+SigName: CurrentServiceMode
+Enum Val:  7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "5G" 3 "4G" 2 "3G" 1 "2G" 0 "No Service" ;
+SigName: TBOXCellularServiceStatus
+Enum Val:  1 "On" 0 "Off" ;
+SigName: DirveAuthSwitchStatus
+Enum Val:  1 "On" 0 "Off" ;
+SigName: FLTPSensorLearnSt
+Enum Val:  1 "No Learned" 0 "Learned" ;
+SigName: RLTPSensorLearnSt
+Enum Val:  1 "No Learned" 0 "Learned" ;
+SigName: FLTPSensorInitSt
+Enum Val:  1 "No Initialized" 0 "Initialized" ;
+SigName: RLTPSensorInitSt
+Enum Val:  1 "No Initialized" 0 "Initialized" ;
+SigName: FLTPSensorLostSt
+Enum Val:  1 "Losted" 0 "No Losted" ;
+SigName: RLTPSensorLostSt
+Enum Val:  1 "Losted" 0 "No Losted" ;
+SigName: FLTPSensorBatterySt
+Enum Val:  1 "Voltage Low" 0 "Voltage Normal" ;
+SigName: RLTPSensorBatterySt
+Enum Val:  1 "Voltage Low" 0 "Voltage Normal" ;
+SigName: FLTPSensorLowPressure
+Enum Val:  1 "Tire Pressure Low" 0 "Tire Pressure Normal" ;
+SigName: RLTPSensorLowPressure
+Enum Val:  1 "Tire Pressure Low" 0 "Tire Pressure Normal" ;
+SigName: ChargeStatus_WCM
+Enum Val:  7 "Invalid value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "Error" 2 "Charging completion(Reserved)" 1 "Charging" 0 "Standby" ;
+SigName: WorkStatus_WCM
+Enum Val:  7 "Invalid value" 6 "Reserved" 5 "Reserved" 4 "Reserved" 3 "WCM shutdown by Switch/CAN" 2 "WCM disabled by BCM" 1 "WCM enabled" 0 "WCM Off" ;
+SigName: SeatBeltSt_Driver
+Enum Val:  3 "Reserved" 2 "Reserved" 1 "Buckled" 0 "Unbuckled" ;
+SigName: LgtSensorSt
+Enum Val:  3 "Initializing" 2 "Reserved" 1 "Valid" 0 "Invalid" ;
+SigName: YRSSt_ACU
+Enum Val:  3 "Initializing" 2 "Reserved" 1 "Valid" 0 "Invalid" ;
